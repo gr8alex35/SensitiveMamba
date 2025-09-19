@@ -1,0 +1,3419 @@
+/home/alexhur3535/anaconda3/envs/cikm/lib/python3.10/site-packages/transformers/utils/hub.py:111: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+[TRAIN START] 2025-09-18 19:54:37  | data_name=SMAP | test=False
+Trainable params num: 94130
+entity 1
+[Epoch 1] Avg Training Time per Iter: 84.48 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 293.96 MB (0.29 GB)
+Epoch 01/15	Train:	rec:1.158637	prob:16.488073	Valid:	rec:0.826410	prob:-0.202264
+[Epoch 2] Avg Training Time per Iter: 69.70 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 296.07 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.595531	prob:8.478095	Valid:	rec:0.694074	prob:-1.220566
+[Epoch 3] Avg Training Time per Iter: 68.30 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 296.26 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.487268	prob:5.850179	Valid:	rec:0.623227	prob:-2.311807
+[Epoch 4] Avg Training Time per Iter: 68.26 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 292.22 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.410793	prob:3.671099	Valid:	rec:0.559199	prob:-3.348594
+[Epoch 5] Avg Training Time per Iter: 71.64 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 292.22 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.368295	prob:2.191032	Valid:	rec:0.528013	prob:-4.034286
+[Epoch 6] Avg Training Time per Iter: 65.57 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 292.34 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.348223	prob:1.026378	Valid:	rec:0.514685	prob:-4.400164
+[Epoch 7] Avg Training Time per Iter: 58.44 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 277.94 MB (0.27 GB)
+Epoch 07/15	Train:	rec:0.335084	prob:0.432131	Valid:	rec:0.504762	prob:-4.517913
+[Epoch 8] Avg Training Time per Iter: 57.61 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 298.35 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.328054	prob:0.113012	Valid:	rec:0.499036	prob:-4.779937
+[Epoch 9] Avg Training Time per Iter: 61.59 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 290.16 MB (0.28 GB)
+Epoch 09/15	Train:	rec:0.319202	prob:-0.426143	Valid:	rec:0.491793	prob:-5.036823
+[Epoch 10] Avg Training Time per Iter: 67.47 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 298.75 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.314022	prob:-0.874500	Valid:	rec:0.486160	prob:-5.241930
+[Epoch 11] Avg Training Time per Iter: 63.37 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 295.09 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.310064	prob:-1.198772	Valid:	rec:0.486133	prob:-5.377464
+[Epoch 12] Avg Training Time per Iter: 60.76 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 295.63 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.309927	prob:-1.420346	Valid:	rec:0.484149	prob:-5.431442
+[Epoch 13] Avg Training Time per Iter: 61.72 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 295.09 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.306751	prob:-1.549662	Valid:	rec:0.482088	prob:-5.564613
+[Epoch 14] Avg Training Time per Iter: 66.58 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 299.59 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.305486	prob:-1.810989	Valid:	rec:0.481681	prob:-5.580228
+[Epoch 15] Avg Training Time per Iter: 51.61 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 301.56 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.304320	prob:-1.950495	Valid:	rec:0.479906	prob:-5.687308
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 2.976184889996939
+Threshold Adjusted: 23.629524059083096
+Test	Before PA	precision:	0.1661	recall:	0.4693	f1:	0.2454	
+Test	After PA	precision:	0.8990	recall:	1.0000	f1:	0.9468	
+📈 AUC          = 0.6196
+📈 AUC (adjust) = 0.9945
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.2454
+📊 F1 (adjust)  = 0.9468
+📈 AUC          = 0.6196
+📈 AUC (adjust) = 0.9945
+Length of preds: 8406
+Length of labels: 8406
+Trainable params num: 94130
+entity 2
+[Epoch 1] Avg Training Time per Iter: 72.86 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 01/15	Train:	rec:1.190036	prob:17.483061	Valid:	rec:0.502048	prob:-0.331290
+[Epoch 2] Avg Training Time per Iter: 68.57 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 281.78 MB (0.28 GB)
+Epoch 02/15	Train:	rec:0.676980	prob:9.093527	Valid:	rec:0.401672	prob:-1.208508
+[Epoch 3] Avg Training Time per Iter: 65.53 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 293.46 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.536002	prob:6.157137	Valid:	rec:0.313145	prob:-2.282238
+[Epoch 4] Avg Training Time per Iter: 60.32 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 296.34 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.456306	prob:4.129992	Valid:	rec:0.267249	prob:-3.240694
+[Epoch 5] Avg Training Time per Iter: 52.21 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 293.35 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.420976	prob:2.506365	Valid:	rec:0.252347	prob:-4.015114
+[Epoch 6] Avg Training Time per Iter: 57.26 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 299.59 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.404747	prob:1.528425	Valid:	rec:0.246808	prob:-4.422840
+[Epoch 7] Avg Training Time per Iter: 67.83 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 292.03 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.396962	prob:0.901797	Valid:	rec:0.242601	prob:-4.656300
+[Epoch 8] Avg Training Time per Iter: 64.20 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 295.98 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.390745	prob:0.559859	Valid:	rec:0.239108	prob:-4.861693
+[Epoch 9] Avg Training Time per Iter: 69.42 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 294.87 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.384435	prob:-0.135337	Valid:	rec:0.236297	prob:-5.115883
+[Epoch 10] Avg Training Time per Iter: 69.20 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 293.40 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.380097	prob:-0.408293	Valid:	rec:0.232910	prob:-5.355011
+[Epoch 11] Avg Training Time per Iter: 60.41 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 293.68 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.376091	prob:-0.778845	Valid:	rec:0.231002	prob:-5.489218
+[Epoch 12] Avg Training Time per Iter: 58.65 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 293.00 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.373865	prob:-1.075470	Valid:	rec:0.229951	prob:-5.591952
+[Epoch 13] Avg Training Time per Iter: 51.40 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.372210	prob:-1.156105	Valid:	rec:0.230238	prob:-5.646934
+[Epoch 14] Avg Training Time per Iter: 48.26 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 293.40 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.370010	prob:-1.316684	Valid:	rec:0.227333	prob:-5.706590
+[Epoch 15] Avg Training Time per Iter: 61.69 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 293.08 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.366999	prob:-1.594192	Valid:	rec:0.226256	prob:-5.759334
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 6.543292971252802
+Threshold Adjusted: 35.481630739408715
+Test	Before PA	precision:	0.3975	recall:	0.5034	f1:	0.4442	
+Test	After PA	precision:	0.9675	recall:	1.0000	f1:	0.9835	
+📈 AUC          = 0.7265
+📈 AUC (adjust) = 0.9989
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.4442
+📊 F1 (adjust)  = 0.9835
+📈 AUC          = 0.7265
+📈 AUC (adjust) = 0.9989
+Length of preds: 7232
+Length of labels: 7232
+Trainable params num: 94130
+entity 3
+[Epoch 1] Avg Training Time per Iter: 62.53 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 295.70 MB (0.29 GB)
+Epoch 01/15	Train:	rec:1.115991	prob:19.087913	Valid:	rec:0.478512	prob:-0.355517
+[Epoch 2] Avg Training Time per Iter: 64.19 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.648032	prob:9.682961	Valid:	rec:0.381034	prob:-1.203032
+[Epoch 3] Avg Training Time per Iter: 66.39 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 298.30 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.539187	prob:6.884531	Valid:	rec:0.308111	prob:-2.046843
+[Epoch 4] Avg Training Time per Iter: 73.93 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 300.63 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.456758	prob:4.980885	Valid:	rec:0.250679	prob:-2.901497
+[Epoch 5] Avg Training Time per Iter: 82.10 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 298.80 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.406303	prob:3.192671	Valid:	rec:0.226100	prob:-3.610624
+[Epoch 6] Avg Training Time per Iter: 72.78 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 301.30 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.385896	prob:2.206381	Valid:	rec:0.221291	prob:-3.951977
+[Epoch 7] Avg Training Time per Iter: 65.61 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 293.50 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.375632	prob:1.597320	Valid:	rec:0.215384	prob:-4.292929
+[Epoch 8] Avg Training Time per Iter: 53.05 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 298.35 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.367785	prob:1.093014	Valid:	rec:0.211556	prob:-4.494932
+[Epoch 9] Avg Training Time per Iter: 50.63 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 288.92 MB (0.28 GB)
+Epoch 09/15	Train:	rec:0.361595	prob:0.541207	Valid:	rec:0.206793	prob:-4.736001
+[Epoch 10] Avg Training Time per Iter: 54.20 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.356033	prob:0.101516	Valid:	rec:0.203974	prob:-5.057228
+[Epoch 11] Avg Training Time per Iter: 56.01 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 293.40 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.352393	prob:-0.150926	Valid:	rec:0.201363	prob:-5.171878
+[Epoch 12] Avg Training Time per Iter: 57.22 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 298.63 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.350351	prob:-0.326555	Valid:	rec:0.200540	prob:-5.239490
+[Epoch 13] Avg Training Time per Iter: 62.28 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 291.49 MB (0.28 GB)
+Epoch 13/15	Train:	rec:0.347719	prob:-0.491099	Valid:	rec:0.198001	prob:-5.456010
+[Epoch 14] Avg Training Time per Iter: 70.32 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 301.51 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.345549	prob:-0.721700	Valid:	rec:0.196610	prob:-5.426670
+[Epoch 15] Avg Training Time per Iter: 68.19 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 281.82 MB (0.28 GB)
+Epoch 15/15	Train:	rec:0.343448	prob:-0.887908	Valid:	rec:0.195468	prob:-5.468706
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 18.28542395387967
+Threshold Adjusted: 707826.6585837316
+Test	Before PA	precision:	0.6152	recall:	0.4012	f1:	0.4856	
+Test	After PA	precision:	1.0000	recall:	0.9407	f1:	0.9695	
+📈 AUC          = 0.6926
+📈 AUC (adjust) = 0.9704
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.4856
+📊 F1 (adjust)  = 0.9695
+📈 AUC          = 0.6926
+📈 AUC (adjust) = 0.9704
+Length of preds: 8417
+Length of labels: 8417
+Trainable params num: 94130
+entity 4
+[Epoch 1] Avg Training Time per Iter: 72.53 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 01/15	Train:	rec:1.228958	prob:16.230941	Valid:	rec:0.447779	prob:-0.305900
+[Epoch 2] Avg Training Time per Iter: 69.40 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 298.81 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.694277	prob:8.975387	Valid:	rec:0.379565	prob:-1.051502
+[Epoch 3] Avg Training Time per Iter: 63.46 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 296.24 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.568901	prob:6.418374	Valid:	rec:0.296191	prob:-1.903457
+[Epoch 4] Avg Training Time per Iter: 55.23 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 292.22 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.480360	prob:4.551034	Valid:	rec:0.235297	prob:-2.943725
+[Epoch 5] Avg Training Time per Iter: 60.03 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 291.32 MB (0.28 GB)
+Epoch 05/15	Train:	rec:0.429942	prob:2.894801	Valid:	rec:0.221264	prob:-3.513208
+[Epoch 6] Avg Training Time per Iter: 70.18 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 292.15 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.413699	prob:1.893181	Valid:	rec:0.211764	prob:-4.028945
+[Epoch 7] Avg Training Time per Iter: 70.97 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 279.05 MB (0.27 GB)
+Epoch 07/15	Train:	rec:0.404548	prob:1.293366	Valid:	rec:0.207423	prob:-4.448540
+[Epoch 8] Avg Training Time per Iter: 59.59 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 298.74 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.398012	prob:0.789603	Valid:	rec:0.204625	prob:-4.752932
+[Epoch 9] Avg Training Time per Iter: 59.38 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 299.59 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.393666	prob:0.367301	Valid:	rec:0.201177	prob:-4.952023
+[Epoch 10] Avg Training Time per Iter: 61.20 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 295.09 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.387936	prob:-0.050164	Valid:	rec:0.200345	prob:-5.085337
+[Epoch 11] Avg Training Time per Iter: 56.07 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 295.91 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.385527	prob:-0.497896	Valid:	rec:0.198528	prob:-5.424862
+[Epoch 12] Avg Training Time per Iter: 52.49 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 298.75 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.383419	prob:-0.748834	Valid:	rec:0.197474	prob:-5.495514
+[Epoch 13] Avg Training Time per Iter: 57.80 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 299.67 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.382538	prob:-0.910373	Valid:	rec:0.196976	prob:-5.487922
+[Epoch 14] Avg Training Time per Iter: 63.94 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 298.87 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.378942	prob:-1.051363	Valid:	rec:0.196043	prob:-5.641560
+[Epoch 15] Avg Training Time per Iter: 69.31 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.378067	prob:-1.342603	Valid:	rec:0.194986	prob:-5.706664
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 1.171588266496575
+Threshold Adjusted: 1188646.6494781426
+Test	Before PA	precision:	0.2136	recall:	0.8790	f1:	0.3437	
+Test	After PA	precision:	1.0000	recall:	1.0000	f1:	1.0000	
+📈 AUC          = 0.6182
+📈 AUC (adjust) = 1.0000
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.3437
+📊 F1 (adjust)  = 1.0000
+📈 AUC          = 0.6182
+📈 AUC (adjust) = 1.0000
+Length of preds: 8433
+Length of labels: 8433
+Trainable params num: 94130
+entity 5
+[Epoch 1] Avg Training Time per Iter: 67.30 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 299.65 MB (0.29 GB)
+Epoch 01/15	Train:	rec:1.119116	prob:15.543981	Valid:	rec:0.480304	prob:-0.327460
+[Epoch 2] Avg Training Time per Iter: 72.42 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 299.59 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.663114	prob:8.167072	Valid:	rec:0.398739	prob:-1.250359
+[Epoch 3] Avg Training Time per Iter: 73.32 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 295.18 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.549399	prob:5.766021	Valid:	rec:0.314789	prob:-2.349606
+[Epoch 4] Avg Training Time per Iter: 62.74 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.475542	prob:3.851418	Valid:	rec:0.276380	prob:-3.188339
+[Epoch 5] Avg Training Time per Iter: 63.94 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 299.59 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.438974	prob:2.438307	Valid:	rec:0.273876	prob:-3.803663
+[Epoch 6] Avg Training Time per Iter: 58.20 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 293.40 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.421274	prob:1.315495	Valid:	rec:0.261086	prob:-4.316910
+[Epoch 7] Avg Training Time per Iter: 62.59 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 293.35 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.417835	prob:0.908007	Valid:	rec:0.258337	prob:-4.537170
+[Epoch 8] Avg Training Time per Iter: 73.16 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 300.46 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.413683	prob:0.267547	Valid:	rec:0.253589	prob:-4.920229
+[Epoch 9] Avg Training Time per Iter: 74.27 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 275.08 MB (0.27 GB)
+Epoch 09/15	Train:	rec:0.408082	prob:-0.119324	Valid:	rec:0.256238	prob:-5.129502
+[Epoch 10] Avg Training Time per Iter: 70.55 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.407605	prob:-0.528977	Valid:	rec:0.252144	prob:-5.307320
+[Epoch 11] Avg Training Time per Iter: 67.40 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 264.13 MB (0.26 GB)
+Epoch 11/15	Train:	rec:0.402687	prob:-0.868256	Valid:	rec:0.256475	prob:-5.453939
+[Epoch 12] Avg Training Time per Iter: 66.75 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 292.21 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.402124	prob:-1.040801	Valid:	rec:0.259087	prob:-5.460236
+[Epoch 13] Avg Training Time per Iter: 61.30 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 293.35 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.400880	prob:-1.232022	Valid:	rec:0.253200	prob:-5.563317
+[Epoch 14] Avg Training Time per Iter: 58.62 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 290.26 MB (0.28 GB)
+Epoch 14/15	Train:	rec:0.401011	prob:-1.418361	Valid:	rec:0.258734	prob:-5.576709
+[Epoch 15] Avg Training Time per Iter: 62.63 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 290.24 MB (0.28 GB)
+Epoch 15/15	Train:	rec:0.399340	prob:-1.537675	Valid:	rec:0.252275	prob:-5.698307
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 1.024004013430943
+Threshold Adjusted: 34087.806139435
+Test	Before PA	precision:	0.6195	recall:	0.9011	f1:	0.7342	
+Test	After PA	precision:	1.0000	recall:	1.0000	f1:	1.0000	
+📈 AUC          = 0.7770
+📈 AUC (adjust) = 1.0000
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.7342
+📊 F1 (adjust)  = 1.0000
+📈 AUC          = 0.7770
+📈 AUC (adjust) = 1.0000
+Length of preds: 8208
+Length of labels: 8208
+Trainable params num: 94130
+entity 6
+[Epoch 1] Avg Training Time per Iter: 64.02 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 299.71 MB (0.29 GB)
+Epoch 01/15	Train:	rec:1.115498	prob:16.596468	Valid:	rec:0.471171	prob:-0.465024
+[Epoch 2] Avg Training Time per Iter: 54.00 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 293.36 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.682378	prob:9.040022	Valid:	rec:0.378555	prob:-1.233845
+[Epoch 3] Avg Training Time per Iter: 64.85 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 280.02 MB (0.27 GB)
+Epoch 03/15	Train:	rec:0.576437	prob:6.342281	Valid:	rec:0.303594	prob:-2.210698
+[Epoch 4] Avg Training Time per Iter: 64.41 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.499286	prob:4.464487	Valid:	rec:0.256291	prob:-3.059594
+[Epoch 5] Avg Training Time per Iter: 69.86 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 295.09 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.452792	prob:2.891714	Valid:	rec:0.230814	prob:-3.794116
+[Epoch 6] Avg Training Time per Iter: 63.98 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 299.42 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.432662	prob:1.832607	Valid:	rec:0.220821	prob:-4.040575
+[Epoch 7] Avg Training Time per Iter: 62.91 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 292.44 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.419874	prob:1.267994	Valid:	rec:0.216360	prob:-4.381112
+[Epoch 8] Avg Training Time per Iter: 55.58 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 287.52 MB (0.28 GB)
+Epoch 08/15	Train:	rec:0.412356	prob:0.646000	Valid:	rec:0.211788	prob:-4.528148
+[Epoch 9] Avg Training Time per Iter: 64.64 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.403516	prob:0.263319	Valid:	rec:0.208308	prob:-4.753155
+[Epoch 10] Avg Training Time per Iter: 70.44 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 299.71 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.394773	prob:-0.132716	Valid:	rec:0.203986	prob:-4.787880
+[Epoch 11] Avg Training Time per Iter: 81.46 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.391032	prob:-0.515722	Valid:	rec:0.203086	prob:-5.056208
+[Epoch 12] Avg Training Time per Iter: 71.98 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.389650	prob:-0.744359	Valid:	rec:0.201857	prob:-5.044067
+[Epoch 13] Avg Training Time per Iter: 68.88 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 298.35 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.388752	prob:-0.907518	Valid:	rec:0.199948	prob:-5.167140
+[Epoch 14] Avg Training Time per Iter: 67.65 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.383474	prob:-1.155059	Valid:	rec:0.198802	prob:-5.366204
+[Epoch 15] Avg Training Time per Iter: 60.21 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 283.39 MB (0.28 GB)
+Epoch 15/15	Train:	rec:0.381472	prob:-1.209892	Valid:	rec:0.197282	prob:-5.320814
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 0.9193497679023755
+Threshold Adjusted: 512037.39542945276
+Test	Before PA	precision:	0.4535	recall:	0.9733	f1:	0.6187	
+Test	After PA	precision:	1.0000	recall:	1.0000	f1:	1.0000	
+📈 AUC          = 0.6838
+📈 AUC (adjust) = 1.0000
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.6187
+📊 F1 (adjust)  = 1.0000
+📈 AUC          = 0.6838
+📈 AUC (adjust) = 1.0000
+Length of preds: 8255
+Length of labels: 8255
+Trainable params num: 94130
+entity 7
+[Epoch 1] Avg Training Time per Iter: 71.06 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 293.40 MB (0.29 GB)
+Epoch 01/15	Train:	rec:1.277998	prob:19.062865	Valid:	rec:0.436306	prob:-0.426817
+[Epoch 2] Avg Training Time per Iter: 70.62 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 301.34 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.649347	prob:9.939740	Valid:	rec:0.349601	prob:-1.241904
+[Epoch 3] Avg Training Time per Iter: 58.28 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 281.83 MB (0.28 GB)
+Epoch 03/15	Train:	rec:0.537557	prob:6.977075	Valid:	rec:0.281758	prob:-2.151745
+[Epoch 4] Avg Training Time per Iter: 64.98 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 294.90 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.467586	prob:4.800549	Valid:	rec:0.238620	prob:-3.056834
+[Epoch 5] Avg Training Time per Iter: 75.56 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 301.50 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.428766	prob:3.257183	Valid:	rec:0.220939	prob:-3.746180
+[Epoch 6] Avg Training Time per Iter: 74.63 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 294.91 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.412299	prob:2.176409	Valid:	rec:0.211739	prob:-4.162544
+[Epoch 7] Avg Training Time per Iter: 67.22 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 293.40 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.403770	prob:1.552219	Valid:	rec:0.205529	prob:-4.364195
+[Epoch 8] Avg Training Time per Iter: 69.44 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 290.25 MB (0.28 GB)
+Epoch 08/15	Train:	rec:0.393760	prob:1.109655	Valid:	rec:0.204379	prob:-4.690865
+[Epoch 9] Avg Training Time per Iter: 66.47 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 293.41 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.386701	prob:0.599060	Valid:	rec:0.198141	prob:-4.928745
+[Epoch 10] Avg Training Time per Iter: 66.36 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 295.09 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.384158	prob:0.221662	Valid:	rec:0.196800	prob:-5.092459
+[Epoch 11] Avg Training Time per Iter: 54.96 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 292.22 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.377713	prob:-0.159244	Valid:	rec:0.194631	prob:-5.293662
+[Epoch 12] Avg Training Time per Iter: 53.72 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 282.37 MB (0.28 GB)
+Epoch 12/15	Train:	rec:0.375036	prob:-0.373186	Valid:	rec:0.193194	prob:-5.394891
+[Epoch 13] Avg Training Time per Iter: 60.37 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 300.70 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.374088	prob:-0.511757	Valid:	rec:0.192130	prob:-5.418058
+[Epoch 14] Avg Training Time per Iter: 79.08 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 292.23 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.372854	prob:-0.716066	Valid:	rec:0.190496	prob:-5.519553
+[Epoch 15] Avg Training Time per Iter: 79.30 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 298.54 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.368885	prob:-0.854457	Valid:	rec:0.190521	prob:-5.551760
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 9.522165392036934
+Threshold Adjusted: 1088025.1371704072
+Test	Before PA	precision:	0.1680	recall:	0.2594	f1:	0.2039	
+Test	After PA	precision:	1.0000	recall:	1.0000	f1:	1.0000	
+📈 AUC          = 0.6036
+📈 AUC (adjust) = 1.0000
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.2039
+📊 F1 (adjust)  = 1.0000
+📈 AUC          = 0.6036
+📈 AUC (adjust) = 1.0000
+Length of preds: 8195
+Length of labels: 8195
+Trainable params num: 94130
+entity 8
+[Epoch 1] Avg Training Time per Iter: 48.45 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 01/15	Train:	rec:0.990053	prob:17.694173	Valid:	rec:0.445069	prob:-0.572834
+[Epoch 2] Avg Training Time per Iter: 47.16 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.617986	prob:9.318283	Valid:	rec:0.339007	prob:-1.424589
+[Epoch 3] Avg Training Time per Iter: 56.40 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 295.09 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.507136	prob:6.379493	Valid:	rec:0.274816	prob:-2.360200
+[Epoch 4] Avg Training Time per Iter: 62.31 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 298.48 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.445904	prob:4.342125	Valid:	rec:0.248753	prob:-3.325049
+[Epoch 5] Avg Training Time per Iter: 73.62 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.410126	prob:2.731356	Valid:	rec:0.231114	prob:-4.072954
+[Epoch 6] Avg Training Time per Iter: 63.86 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.394175	prob:1.673589	Valid:	rec:0.225467	prob:-4.473289
+[Epoch 7] Avg Training Time per Iter: 61.33 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 295.11 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.388138	prob:1.236246	Valid:	rec:0.222768	prob:-4.810704
+[Epoch 8] Avg Training Time per Iter: 59.83 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 300.67 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.381842	prob:0.716491	Valid:	rec:0.219347	prob:-4.911729
+[Epoch 9] Avg Training Time per Iter: 51.42 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 299.17 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.376704	prob:0.336513	Valid:	rec:0.216470	prob:-5.156047
+[Epoch 10] Avg Training Time per Iter: 51.65 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 295.09 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.372891	prob:-0.194183	Valid:	rec:0.215166	prob:-5.295936
+[Epoch 11] Avg Training Time per Iter: 60.72 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 293.96 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.368774	prob:-0.515515	Valid:	rec:0.214094	prob:-5.469327
+[Epoch 12] Avg Training Time per Iter: 67.24 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 297.81 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.367978	prob:-0.636851	Valid:	rec:0.212763	prob:-5.617551
+[Epoch 13] Avg Training Time per Iter: 70.70 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 294.10 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.365909	prob:-0.801213	Valid:	rec:0.211982	prob:-5.709949
+[Epoch 14] Avg Training Time per Iter: 77.03 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 298.35 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.364048	prob:-0.950944	Valid:	rec:0.210662	prob:-5.815994
+[Epoch 15] Avg Training Time per Iter: 72.82 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 300.12 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.362918	prob:-1.168241	Valid:	rec:0.210232	prob:-5.832176
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 21.24313058792369
+Threshold Adjusted: 220219.90632723275
+Test	Before PA	precision:	0.3185	recall:	0.7692	f1:	0.4505	
+Test	After PA	precision:	1.0000	recall:	1.0000	f1:	1.0000	
+📈 AUC          = 0.8780
+📈 AUC (adjust) = 1.0000
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.4505
+📊 F1 (adjust)  = 1.0000
+📈 AUC          = 0.8780
+📈 AUC (adjust) = 1.0000
+Length of preds: 8201
+Length of labels: 8201
+Trainable params num: 94130
+entity 9
+[Epoch 1] Avg Training Time per Iter: 56.87 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 01/15	Train:	rec:1.114264	prob:18.555565	Valid:	rec:0.511769	prob:-0.529272
+[Epoch 2] Avg Training Time per Iter: 53.52 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 293.40 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.653889	prob:9.804594	Valid:	rec:0.392988	prob:-1.333604
+[Epoch 3] Avg Training Time per Iter: 66.58 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 292.22 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.514842	prob:6.470756	Valid:	rec:0.305527	prob:-2.265130
+[Epoch 4] Avg Training Time per Iter: 74.98 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 288.89 MB (0.28 GB)
+Epoch 04/15	Train:	rec:0.439513	prob:4.455857	Valid:	rec:0.269673	prob:-3.200003
+[Epoch 5] Avg Training Time per Iter: 63.69 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 292.44 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.405363	prob:2.975666	Valid:	rec:0.255734	prob:-3.892576
+[Epoch 6] Avg Training Time per Iter: 50.81 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 298.35 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.390053	prob:2.009487	Valid:	rec:0.252304	prob:-4.261396
+[Epoch 7] Avg Training Time per Iter: 47.73 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.386562	prob:1.411059	Valid:	rec:0.247617	prob:-4.470160
+[Epoch 8] Avg Training Time per Iter: 46.67 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 283.20 MB (0.28 GB)
+Epoch 08/15	Train:	rec:0.379605	prob:0.830956	Valid:	rec:0.244932	prob:-4.728177
+[Epoch 9] Avg Training Time per Iter: 53.22 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.376569	prob:0.414207	Valid:	rec:0.242403	prob:-5.065160
+[Epoch 10] Avg Training Time per Iter: 64.21 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 293.58 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.372148	prob:-0.088032	Valid:	rec:0.241159	prob:-5.128449
+[Epoch 11] Avg Training Time per Iter: 64.66 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 292.15 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.374687	prob:-0.465509	Valid:	rec:0.239621	prob:-5.314528
+[Epoch 12] Avg Training Time per Iter: 66.30 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 299.56 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.368632	prob:-0.637465	Valid:	rec:0.238326	prob:-5.392654
+[Epoch 13] Avg Training Time per Iter: 77.81 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 301.65 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.362951	prob:-0.847240	Valid:	rec:0.237508	prob:-5.503694
+[Epoch 14] Avg Training Time per Iter: 71.49 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 295.09 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.362766	prob:-1.070438	Valid:	rec:0.236521	prob:-5.518246
+[Epoch 15] Avg Training Time per Iter: 74.47 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 295.09 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.362239	prob:-1.271129	Valid:	rec:0.236769	prob:-5.696148
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 6.178733311191501
+Threshold Adjusted: 4677674.790731889
+Test	Before PA	precision:	0.2885	recall:	0.6286	f1:	0.3955	
+Test	After PA	precision:	1.0000	recall:	1.0000	f1:	1.0000	
+📈 AUC          = 0.7869
+📈 AUC (adjust) = 1.0000
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.3955
+📊 F1 (adjust)  = 1.0000
+📈 AUC          = 0.7869
+📈 AUC (adjust) = 1.0000
+Length of preds: 8211
+Length of labels: 8211
+Trainable params num: 94130
+entity 10
+[Epoch 1] Avg Training Time per Iter: 65.75 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 292.22 MB (0.29 GB)
+Epoch 01/15	Train:	rec:1.279337	prob:16.415783	Valid:	rec:0.453719	prob:-0.238227
+[Epoch 2] Avg Training Time per Iter: 54.68 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 293.40 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.661743	prob:9.141797	Valid:	rec:0.360990	prob:-1.013926
+[Epoch 3] Avg Training Time per Iter: 48.44 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 287.52 MB (0.28 GB)
+Epoch 03/15	Train:	rec:0.546654	prob:6.485849	Valid:	rec:0.276728	prob:-1.927787
+[Epoch 4] Avg Training Time per Iter: 53.91 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.461697	prob:4.524662	Valid:	rec:0.233744	prob:-2.952740
+[Epoch 5] Avg Training Time per Iter: 55.49 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 294.26 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.418753	prob:2.829006	Valid:	rec:0.219361	prob:-3.781959
+[Epoch 6] Avg Training Time per Iter: 66.84 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 297.96 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.405328	prob:1.750386	Valid:	rec:0.213854	prob:-4.218971
+[Epoch 7] Avg Training Time per Iter: 69.70 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 297.79 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.398899	prob:1.184926	Valid:	rec:0.209270	prob:-4.607935
+[Epoch 8] Avg Training Time per Iter: 69.76 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 292.22 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.393644	prob:0.580188	Valid:	rec:0.208205	prob:-4.937196
+[Epoch 9] Avg Training Time per Iter: 60.07 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 291.32 MB (0.28 GB)
+Epoch 09/15	Train:	rec:0.388485	prob:0.069865	Valid:	rec:0.206401	prob:-5.059480
+[Epoch 10] Avg Training Time per Iter: 58.19 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 293.40 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.384270	prob:-0.375625	Valid:	rec:0.202732	prob:-5.346469
+[Epoch 11] Avg Training Time per Iter: 51.11 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.382100	prob:-0.754169	Valid:	rec:0.202845	prob:-5.554850
+[Epoch 12] Avg Training Time per Iter: 54.47 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.380689	prob:-0.908735	Valid:	rec:0.200692	prob:-5.643653
+[Epoch 13] Avg Training Time per Iter: 54.71 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 297.66 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.378351	prob:-1.188288	Valid:	rec:0.200325	prob:-5.698154
+[Epoch 14] Avg Training Time per Iter: 60.76 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 295.59 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.377886	prob:-1.353635	Valid:	rec:0.199466	prob:-5.778850
+[Epoch 15] Avg Training Time per Iter: 62.67 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.374699	prob:-1.471416	Valid:	rec:0.198193	prob:-5.880723
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 8.573652558712466
+Threshold Adjusted: 169335.16434405706
+Test	Before PA	precision:	0.4992	recall:	0.4887	f1:	0.4939	
+Test	After PA	precision:	1.0000	recall:	1.0000	f1:	1.0000	
+📈 AUC          = 0.7248
+📈 AUC (adjust) = 1.0000
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.4939
+📊 F1 (adjust)  = 1.0000
+📈 AUC          = 0.7248
+📈 AUC (adjust) = 1.0000
+Length of preds: 8433
+Length of labels: 8433
+Trainable params num: 94130
+entity 11
+[Epoch 1] Avg Training Time per Iter: 60.38 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 294.39 MB (0.29 GB)
+Epoch 01/15	Train:	rec:1.059943	prob:15.966694	Valid:	rec:0.458749	prob:-0.299639
+[Epoch 2] Avg Training Time per Iter: 59.13 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 299.70 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.629769	prob:8.689699	Valid:	rec:0.362889	prob:-1.142547
+[Epoch 3] Avg Training Time per Iter: 68.99 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 280.00 MB (0.27 GB)
+Epoch 03/15	Train:	rec:0.526029	prob:6.229403	Valid:	rec:0.299458	prob:-2.025192
+[Epoch 4] Avg Training Time per Iter: 73.23 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 293.40 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.461505	prob:4.358817	Valid:	rec:0.258837	prob:-3.037848
+[Epoch 5] Avg Training Time per Iter: 58.14 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 298.35 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.422391	prob:2.949379	Valid:	rec:0.238820	prob:-3.612263
+[Epoch 6] Avg Training Time per Iter: 54.42 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 298.35 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.405419	prob:1.813323	Valid:	rec:0.232362	prob:-4.056539
+[Epoch 7] Avg Training Time per Iter: 55.60 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 293.35 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.396699	prob:1.324817	Valid:	rec:0.226240	prob:-4.359494
+[Epoch 8] Avg Training Time per Iter: 50.98 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 293.40 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.389535	prob:0.755226	Valid:	rec:0.222503	prob:-4.618462
+[Epoch 9] Avg Training Time per Iter: 51.04 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 293.34 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.383569	prob:0.267401	Valid:	rec:0.220932	prob:-4.730650
+[Epoch 10] Avg Training Time per Iter: 55.66 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 292.20 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.377853	prob:-0.152416	Valid:	rec:0.219155	prob:-4.958743
+[Epoch 11] Avg Training Time per Iter: 54.94 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 298.54 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.375647	prob:-0.536000	Valid:	rec:0.218083	prob:-5.196110
+[Epoch 12] Avg Training Time per Iter: 64.18 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 288.82 MB (0.28 GB)
+Epoch 12/15	Train:	rec:0.371901	prob:-0.781686	Valid:	rec:0.215729	prob:-5.236976
+[Epoch 13] Avg Training Time per Iter: 70.65 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 295.25 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.371527	prob:-0.912995	Valid:	rec:0.214076	prob:-5.317704
+[Epoch 14] Avg Training Time per Iter: 67.85 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 297.89 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.369483	prob:-1.116203	Valid:	rec:0.214490	prob:-5.440339
+[Epoch 15] Avg Training Time per Iter: 60.57 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.367677	prob:-1.311003	Valid:	rec:0.214038	prob:-5.489689
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 4.977730504661296
+Threshold Adjusted: 395400.3184790665
+Test	Before PA	precision:	0.1550	recall:	0.2914	f1:	0.2024	
+Test	After PA	precision:	1.0000	recall:	1.0000	f1:	1.0000	
+📈 AUC          = 0.6103
+📈 AUC (adjust) = 1.0000
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.2024
+📊 F1 (adjust)  = 1.0000
+📈 AUC          = 0.6103
+📈 AUC (adjust) = 1.0000
+Length of preds: 8203
+Length of labels: 8203
+Trainable params num: 94130
+entity 12
+[Epoch 1] Avg Training Time per Iter: 65.69 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 296.80 MB (0.29 GB)
+Epoch 01/15	Train:	rec:1.150184	prob:16.692399	Valid:	rec:0.439187	prob:-0.312631
+[Epoch 2] Avg Training Time per Iter: 76.65 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 294.17 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.592995	prob:8.779631	Valid:	rec:0.320779	prob:-1.322060
+[Epoch 3] Avg Training Time per Iter: 72.23 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 291.31 MB (0.28 GB)
+Epoch 03/15	Train:	rec:0.474835	prob:5.840367	Valid:	rec:0.253181	prob:-2.315075
+[Epoch 4] Avg Training Time per Iter: 67.30 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 299.04 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.409972	prob:3.890186	Valid:	rec:0.221352	prob:-3.196633
+[Epoch 5] Avg Training Time per Iter: 65.20 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 299.59 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.379369	prob:2.545156	Valid:	rec:0.210428	prob:-3.476972
+[Epoch 6] Avg Training Time per Iter: 58.13 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 301.53 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.369221	prob:1.619564	Valid:	rec:0.205185	prob:-4.122145
+[Epoch 7] Avg Training Time per Iter: 56.17 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 288.90 MB (0.28 GB)
+Epoch 07/15	Train:	rec:0.360226	prob:1.004846	Valid:	rec:0.202446	prob:-4.352615
+[Epoch 8] Avg Training Time per Iter: 56.34 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 297.77 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.355645	prob:0.532735	Valid:	rec:0.200889	prob:-4.548628
+[Epoch 9] Avg Training Time per Iter: 56.23 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 295.09 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.351522	prob:0.188749	Valid:	rec:0.198456	prob:-4.794385
+[Epoch 10] Avg Training Time per Iter: 54.11 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 295.43 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.347608	prob:-0.287419	Valid:	rec:0.197043	prob:-4.965205
+[Epoch 11] Avg Training Time per Iter: 67.38 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 276.37 MB (0.27 GB)
+Epoch 11/15	Train:	rec:0.345942	prob:-0.601563	Valid:	rec:0.196666	prob:-5.027513
+[Epoch 12] Avg Training Time per Iter: 60.72 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.342974	prob:-0.602175	Valid:	rec:0.195817	prob:-5.147889
+[Epoch 13] Avg Training Time per Iter: 59.96 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.343395	prob:-0.841051	Valid:	rec:0.194760	prob:-5.175450
+[Epoch 14] Avg Training Time per Iter: 58.39 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 295.09 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.341583	prob:-0.993901	Valid:	rec:0.194462	prob:-5.235489
+[Epoch 15] Avg Training Time per Iter: 66.06 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.338632	prob:-1.176576	Valid:	rec:0.194055	prob:-5.350933
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 15.389490700399353
+Threshold Adjusted: 609514.1217287249
+Test	Before PA	precision:	0.6806	recall:	0.6125	f1:	0.6447	
+Test	After PA	precision:	1.0000	recall:	0.8437	f1:	0.9153	
+📈 AUC          = 0.8006
+📈 AUC (adjust) = 0.9219
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.6447
+📊 F1 (adjust)  = 0.9153
+📈 AUC          = 0.8006
+📈 AUC (adjust) = 0.9219
+Length of preds: 8406
+Length of labels: 8406
+Trainable params num: 94130
+entity 13
+[Epoch 1] Avg Training Time per Iter: 62.23 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 297.31 MB (0.29 GB)
+Epoch 01/15	Train:	rec:1.302091	prob:17.759877	Valid:	rec:0.465197	prob:-0.448928
+[Epoch 2] Avg Training Time per Iter: 55.34 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 292.39 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.673495	prob:9.877671	Valid:	rec:0.381941	prob:-1.089835
+[Epoch 3] Avg Training Time per Iter: 54.25 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 281.81 MB (0.28 GB)
+Epoch 03/15	Train:	rec:0.554367	prob:6.732315	Valid:	rec:0.307002	prob:-1.815667
+[Epoch 4] Avg Training Time per Iter: 62.72 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 293.36 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.467446	prob:4.833920	Valid:	rec:0.250670	prob:-2.701362
+[Epoch 5] Avg Training Time per Iter: 76.88 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 290.26 MB (0.28 GB)
+Epoch 05/15	Train:	rec:0.410359	prob:3.297405	Valid:	rec:0.222597	prob:-3.426828
+[Epoch 6] Avg Training Time per Iter: 80.83 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 295.10 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.387870	prob:2.232853	Valid:	rec:0.215211	prob:-3.803333
+[Epoch 7] Avg Training Time per Iter: 82.49 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.378387	prob:1.627323	Valid:	rec:0.210988	prob:-4.069409
+[Epoch 8] Avg Training Time per Iter: 65.22 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 274.29 MB (0.27 GB)
+Epoch 08/15	Train:	rec:0.371373	prob:1.042615	Valid:	rec:0.209185	prob:-4.438483
+[Epoch 9] Avg Training Time per Iter: 59.66 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 291.78 MB (0.28 GB)
+Epoch 09/15	Train:	rec:0.365987	prob:0.565628	Valid:	rec:0.205448	prob:-4.727182
+[Epoch 10] Avg Training Time per Iter: 60.50 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 295.38 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.361742	prob:0.247930	Valid:	rec:0.204672	prob:-4.790011
+[Epoch 11] Avg Training Time per Iter: 49.74 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 291.38 MB (0.28 GB)
+Epoch 11/15	Train:	rec:0.359866	prob:-0.131397	Valid:	rec:0.204431	prob:-5.084247
+[Epoch 12] Avg Training Time per Iter: 62.84 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 299.85 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.358079	prob:-0.284102	Valid:	rec:0.204033	prob:-5.129408
+[Epoch 13] Avg Training Time per Iter: 60.96 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 294.38 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.356850	prob:-0.510888	Valid:	rec:0.203274	prob:-5.240493
+[Epoch 14] Avg Training Time per Iter: 55.22 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.356859	prob:-0.588501	Valid:	rec:0.202512	prob:-5.161797
+[Epoch 15] Avg Training Time per Iter: 54.11 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 292.91 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.354892	prob:-0.777349	Valid:	rec:0.201799	prob:-5.300448
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 22.65036579258698
+Threshold Adjusted: 31.367211582200312
+Test	Before PA	precision:	0.7204	recall:	0.6860	f1:	0.7028	
+Test	After PA	precision:	0.9015	recall:	1.0000	f1:	0.9482	
+📈 AUC          = 0.8382
+📈 AUC (adjust) = 0.9980
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.7028
+📊 F1 (adjust)  = 0.9482
+📈 AUC          = 0.8382
+📈 AUC (adjust) = 0.9980
+Length of preds: 8415
+Length of labels: 8415
+Trainable params num: 94130
+entity 14
+[Epoch 1] Avg Training Time per Iter: 74.28 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 295.09 MB (0.29 GB)
+Epoch 01/15	Train:	rec:0.996207	prob:16.792840	Valid:	rec:0.441354	prob:-0.593262
+[Epoch 2] Avg Training Time per Iter: 65.28 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 299.71 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.615314	prob:9.095853	Valid:	rec:0.358305	prob:-1.466528
+[Epoch 3] Avg Training Time per Iter: 63.04 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 290.95 MB (0.28 GB)
+Epoch 03/15	Train:	rec:0.514648	prob:6.468627	Valid:	rec:0.288156	prob:-2.381857
+[Epoch 4] Avg Training Time per Iter: 62.17 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 290.26 MB (0.28 GB)
+Epoch 04/15	Train:	rec:0.438410	prob:4.390596	Valid:	rec:0.247088	prob:-3.291642
+[Epoch 5] Avg Training Time per Iter: 48.91 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.399036	prob:2.808076	Valid:	rec:0.226584	prob:-3.765934
+[Epoch 6] Avg Training Time per Iter: 48.10 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 300.76 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.382158	prob:1.787590	Valid:	rec:0.218758	prob:-4.202567
+[Epoch 7] Avg Training Time per Iter: 48.74 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.374265	prob:1.188787	Valid:	rec:0.212141	prob:-4.452455
+[Epoch 8] Avg Training Time per Iter: 56.04 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 292.16 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.366334	prob:0.597269	Valid:	rec:0.208226	prob:-4.661423
+[Epoch 9] Avg Training Time per Iter: 71.82 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 291.79 MB (0.28 GB)
+Epoch 09/15	Train:	rec:0.360683	prob:0.179736	Valid:	rec:0.203817	prob:-4.807620
+[Epoch 10] Avg Training Time per Iter: 72.75 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 293.40 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.355861	prob:-0.236995	Valid:	rec:0.200827	prob:-5.059986
+[Epoch 11] Avg Training Time per Iter: 65.58 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 295.02 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.352770	prob:-0.463214	Valid:	rec:0.199031	prob:-5.197537
+[Epoch 12] Avg Training Time per Iter: 63.35 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 281.81 MB (0.28 GB)
+Epoch 12/15	Train:	rec:0.350177	prob:-0.777058	Valid:	rec:0.198204	prob:-5.166609
+[Epoch 13] Avg Training Time per Iter: 49.16 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.348807	prob:-0.901559	Valid:	rec:0.197240	prob:-5.219849
+[Epoch 14] Avg Training Time per Iter: 48.72 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 295.09 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.348169	prob:-1.069309	Valid:	rec:0.196753	prob:-5.312717
+[Epoch 15] Avg Training Time per Iter: 46.12 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 299.05 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.344944	prob:-1.203640	Valid:	rec:0.194988	prob:-5.292624
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 7.535464952964955
+Threshold Adjusted: 37.79851774754478
+Test	Before PA	precision:	0.2803	recall:	0.4733	f1:	0.3521	
+Test	After PA	precision:	0.9493	recall:	1.0000	f1:	0.9740	
+📈 AUC          = 0.6916
+📈 AUC (adjust) = 0.9980
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.3521
+📊 F1 (adjust)  = 0.9740
+📈 AUC          = 0.6916
+📈 AUC (adjust) = 0.9980
+Length of preds: 8413
+Length of labels: 8413
+Trainable params num: 94130
+entity 15
+[Epoch 1] Avg Training Time per Iter: 71.88 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 01/15	Train:	rec:1.094441	prob:15.818134	Valid:	rec:0.656136	prob:-0.319101
+[Epoch 2] Avg Training Time per Iter: 74.29 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 293.95 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.679564	prob:8.226025	Valid:	rec:0.556213	prob:-1.051942
+[Epoch 3] Avg Training Time per Iter: 62.36 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 294.65 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.588245	prob:5.864464	Valid:	rec:0.488430	prob:-1.861447
+[Epoch 4] Avg Training Time per Iter: 59.15 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 290.24 MB (0.28 GB)
+Epoch 04/15	Train:	rec:0.516960	prob:4.061274	Valid:	rec:0.431189	prob:-2.716060
+[Epoch 5] Avg Training Time per Iter: 55.59 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 296.34 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.461252	prob:2.766396	Valid:	rec:0.387033	prob:-3.372104
+[Epoch 6] Avg Training Time per Iter: 57.66 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.433680	prob:1.713512	Valid:	rec:0.372439	prob:-3.738685
+[Epoch 7] Avg Training Time per Iter: 59.19 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 301.75 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.421184	prob:1.078075	Valid:	rec:0.364409	prob:-3.935727
+[Epoch 8] Avg Training Time per Iter: 62.00 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 295.59 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.412726	prob:0.451377	Valid:	rec:0.357167	prob:-4.146070
+[Epoch 9] Avg Training Time per Iter: 67.35 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.406450	prob:0.033322	Valid:	rec:0.354425	prob:-4.162399
+[Epoch 10] Avg Training Time per Iter: 66.81 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 288.92 MB (0.28 GB)
+Epoch 10/15	Train:	rec:0.401028	prob:-0.446003	Valid:	rec:0.352558	prob:-4.011588
+[Epoch 11] Avg Training Time per Iter: 66.38 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 298.35 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.400750	prob:-0.726807	Valid:	rec:0.351972	prob:-4.362764
+[Epoch 12] Avg Training Time per Iter: 65.88 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 292.15 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.397527	prob:-0.860923	Valid:	rec:0.351683	prob:-4.338274
+[Epoch 13] Avg Training Time per Iter: 64.43 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 300.50 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.398447	prob:-1.076548	Valid:	rec:0.352266	prob:-4.367784
+[Epoch 14] Avg Training Time per Iter: 74.63 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 281.81 MB (0.28 GB)
+Epoch 14/15	Train:	rec:0.395750	prob:-1.220342	Valid:	rec:0.350040	prob:-4.768988
+[Epoch 15] Avg Training Time per Iter: 69.25 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 280.02 MB (0.27 GB)
+Epoch 15/15	Train:	rec:0.394051	prob:-1.534294	Valid:	rec:0.349249	prob:-4.484420
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 1.4215329171340627
+Threshold Adjusted: 20.24278255445698
+Test	Before PA	precision:	0.0395	recall:	0.6782	f1:	0.0747	
+Test	After PA	precision:	0.6842	recall:	0.8467	f1:	0.7568	
+📈 AUC          = 0.5792
+📈 AUC (adjust) = 0.9172
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.0747
+📊 F1 (adjust)  = 0.7568
+📈 AUC          = 0.5792
+📈 AUC (adjust) = 0.9172
+Length of preds: 8541
+Length of labels: 8541
+Trainable params num: 94130
+entity 16
+[Epoch 1] Avg Training Time per Iter: 53.75 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 01/15	Train:	rec:1.111326	prob:18.220782	Valid:	rec:0.428149	prob:-0.552576
+[Epoch 2] Avg Training Time per Iter: 58.49 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.683826	prob:9.656540	Valid:	rec:0.348678	prob:-1.484547
+[Epoch 3] Avg Training Time per Iter: 61.92 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.579526	prob:6.901885	Valid:	rec:0.270558	prob:-2.411246
+[Epoch 4] Avg Training Time per Iter: 66.53 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 289.75 MB (0.28 GB)
+Epoch 04/15	Train:	rec:0.499911	prob:4.677915	Valid:	rec:0.219632	prob:-3.212542
+[Epoch 5] Avg Training Time per Iter: 64.08 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.463122	prob:3.220936	Valid:	rec:0.202816	prob:-3.820277
+[Epoch 6] Avg Training Time per Iter: 66.62 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.446228	prob:2.089202	Valid:	rec:0.194366	prob:-4.239015
+[Epoch 7] Avg Training Time per Iter: 62.49 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 298.54 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.438004	prob:1.496011	Valid:	rec:0.190299	prob:-4.454109
+[Epoch 8] Avg Training Time per Iter: 51.47 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 290.24 MB (0.28 GB)
+Epoch 08/15	Train:	rec:0.433526	prob:0.964655	Valid:	rec:0.187302	prob:-4.844480
+[Epoch 9] Avg Training Time per Iter: 51.29 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.428199	prob:0.508004	Valid:	rec:0.183110	prob:-4.932866
+[Epoch 10] Avg Training Time per Iter: 56.59 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.422955	prob:0.037757	Valid:	rec:0.181569	prob:-5.247867
+[Epoch 11] Avg Training Time per Iter: 57.14 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 293.35 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.421147	prob:-0.225979	Valid:	rec:0.181205	prob:-5.391972
+[Epoch 12] Avg Training Time per Iter: 62.23 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 297.32 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.420226	prob:-0.407281	Valid:	rec:0.179692	prob:-5.455787
+[Epoch 13] Avg Training Time per Iter: 57.94 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 294.25 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.417464	prob:-0.591707	Valid:	rec:0.178820	prob:-5.614850
+[Epoch 14] Avg Training Time per Iter: 55.76 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 302.17 MB (0.30 GB)
+Epoch 14/15	Train:	rec:0.416374	prob:-0.804594	Valid:	rec:0.177985	prob:-5.706572
+[Epoch 15] Avg Training Time per Iter: 46.60 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 292.34 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.416135	prob:-0.952987	Valid:	rec:0.177590	prob:-5.763501
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 469.70613558745197
+Threshold Adjusted: 469.70613558745197
+Test	Before PA	precision:	0.3000	recall:	0.0357	f1:	0.0638	
+Test	After PA	precision:	0.9231	recall:	1.0000	f1:	0.9600	
+📈 AUC          = 0.5174
+📈 AUC (adjust) = 0.9996
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.0638
+📊 F1 (adjust)  = 0.9600
+📈 AUC          = 0.5174
+📈 AUC (adjust) = 0.9996
+Length of preds: 8541
+Length of labels: 8541
+Trainable params num: 94130
+entity 17
+[Epoch 1] Avg Training Time per Iter: 70.35 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 298.78 MB (0.29 GB)
+Epoch 01/15	Train:	rec:1.095971	prob:15.785124	Valid:	rec:0.502645	prob:-0.310430
+[Epoch 2] Avg Training Time per Iter: 59.44 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 300.59 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.674773	prob:8.701667	Valid:	rec:0.430153	prob:-1.194639
+[Epoch 3] Avg Training Time per Iter: 68.70 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 294.33 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.570592	prob:6.041876	Valid:	rec:0.355542	prob:-2.219474
+[Epoch 4] Avg Training Time per Iter: 61.45 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 299.59 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.483261	prob:4.186118	Valid:	rec:0.281614	prob:-3.231717
+[Epoch 5] Avg Training Time per Iter: 54.71 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.424223	prob:2.465120	Valid:	rec:0.261470	prob:-4.016595
+[Epoch 6] Avg Training Time per Iter: 60.80 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 290.60 MB (0.28 GB)
+Epoch 06/15	Train:	rec:0.406158	prob:1.386686	Valid:	rec:0.254813	prob:-4.425616
+[Epoch 7] Avg Training Time per Iter: 56.27 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 292.88 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.396711	prob:0.832565	Valid:	rec:0.249305	prob:-4.696237
+[Epoch 8] Avg Training Time per Iter: 68.06 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 300.17 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.392639	prob:0.263093	Valid:	rec:0.245366	prob:-4.842799
+[Epoch 9] Avg Training Time per Iter: 65.61 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 299.59 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.384843	prob:-0.119890	Valid:	rec:0.244403	prob:-4.935124
+[Epoch 10] Avg Training Time per Iter: 67.98 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 295.10 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.377894	prob:-0.666243	Valid:	rec:0.240261	prob:-5.322227
+[Epoch 11] Avg Training Time per Iter: 57.32 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 296.13 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.379512	prob:-1.019346	Valid:	rec:0.239618	prob:-5.424205
+[Epoch 12] Avg Training Time per Iter: 50.01 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 291.51 MB (0.28 GB)
+Epoch 12/15	Train:	rec:0.374001	prob:-1.172916	Valid:	rec:0.238991	prob:-5.460081
+[Epoch 13] Avg Training Time per Iter: 47.64 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 279.45 MB (0.27 GB)
+Epoch 13/15	Train:	rec:0.370247	prob:-1.391243	Valid:	rec:0.236957	prob:-5.548467
+[Epoch 14] Avg Training Time per Iter: 48.49 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 294.76 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.370565	prob:-1.490691	Valid:	rec:0.236125	prob:-5.661264
+[Epoch 15] Avg Training Time per Iter: 51.40 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 288.90 MB (0.28 GB)
+Epoch 15/15	Train:	rec:0.367671	prob:-1.693172	Valid:	rec:0.234954	prob:-5.729876
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 1.032096147704677
+Threshold Adjusted: 799148.9030050695
+Test	Before PA	precision:	0.5907	recall:	0.9312	f1:	0.7229	
+Test	After PA	precision:	1.0000	recall:	1.0000	f1:	1.0000	
+📈 AUC          = 0.7664
+📈 AUC (adjust) = 1.0000
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.7229
+📊 F1 (adjust)  = 1.0000
+📈 AUC          = 0.7664
+📈 AUC (adjust) = 1.0000
+Length of preds: 8410
+Length of labels: 8410
+Trainable params num: 94130
+entity 18
+[Epoch 1] Avg Training Time per Iter: 55.17 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 288.88 MB (0.28 GB)
+Epoch 01/15	Train:	rec:1.050750	prob:14.630960	Valid:	rec:0.478123	prob:-0.325955
+[Epoch 2] Avg Training Time per Iter: 55.71 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 295.11 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.634236	prob:8.141587	Valid:	rec:0.398088	prob:-1.330886
+[Epoch 3] Avg Training Time per Iter: 64.27 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 281.83 MB (0.28 GB)
+Epoch 03/15	Train:	rec:0.550037	prob:5.747236	Valid:	rec:0.338649	prob:-2.454657
+[Epoch 4] Avg Training Time per Iter: 70.05 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 296.34 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.467055	prob:3.523648	Valid:	rec:0.296792	prob:-3.223348
+[Epoch 5] Avg Training Time per Iter: 59.87 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.436560	prob:2.305723	Valid:	rec:0.282712	prob:-2.305988
+[Epoch 6] Avg Training Time per Iter: 64.77 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 292.17 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.420158	prob:1.423319	Valid:	rec:0.272713	prob:-4.141127
+[Epoch 7] Avg Training Time per Iter: 66.41 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 293.81 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.411341	prob:0.832336	Valid:	rec:0.270069	prob:-2.911738
+[Epoch 8] Avg Training Time per Iter: 66.72 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 293.41 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.404306	prob:0.346691	Valid:	rec:0.265407	prob:-2.566365
+[Epoch 9] Avg Training Time per Iter: 61.90 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 299.59 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.399867	prob:0.338025	Valid:	rec:0.264266	prob:-4.085744
+[Epoch 10] Avg Training Time per Iter: 71.86 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 301.34 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.450054	prob:-0.127408	Valid:	rec:0.263961	prob:-4.547225
+[Epoch 11] Avg Training Time per Iter: 67.92 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 292.21 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.392891	prob:-0.626959	Valid:	rec:0.260276	prob:-5.165877
+[Epoch 12] Avg Training Time per Iter: 50.08 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 296.34 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.443588	prob:-0.750071	Valid:	rec:0.259886	prob:-5.057486
+[Epoch 13] Avg Training Time per Iter: 48.02 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.391624	prob:-1.016577	Valid:	rec:0.259644	prob:-5.286166
+[Epoch 14] Avg Training Time per Iter: 49.16 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 298.35 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.389698	prob:-1.132136	Valid:	rec:0.259740	prob:-4.875413
+[Epoch 15] Avg Training Time per Iter: 57.39 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 300.26 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.388109	prob:-1.103153	Valid:	rec:0.258227	prob:-5.440967
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 59.4407625671396
+Threshold Adjusted: 43514.785192075076
+Test	Before PA	precision:	0.9852	recall:	0.3796	f1:	0.5480	
+Test	After PA	precision:	1.0000	recall:	1.0000	f1:	1.0000	
+📈 AUC          = 0.6893
+📈 AUC (adjust) = 1.0000
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.5480
+📊 F1 (adjust)  = 1.0000
+📈 AUC          = 0.6893
+📈 AUC (adjust) = 1.0000
+Length of preds: 8110
+Length of labels: 8110
+Trainable params num: 94130
+entity 19
+[Epoch 1] Avg Training Time per Iter: 55.68 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 296.34 MB (0.29 GB)
+Epoch 01/15	Train:	rec:1.202070	prob:15.376625	Valid:	rec:0.490716	prob:-0.203194
+[Epoch 2] Avg Training Time per Iter: 46.50 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 291.31 MB (0.28 GB)
+Epoch 02/15	Train:	rec:0.699645	prob:7.839176	Valid:	rec:0.395256	prob:-1.301112
+[Epoch 3] Avg Training Time per Iter: 51.26 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 295.09 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.577182	prob:5.548314	Valid:	rec:0.309811	prob:-2.490613
+[Epoch 4] Avg Training Time per Iter: 51.13 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 292.19 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.491690	prob:3.629333	Valid:	rec:0.256629	prob:-3.461235
+[Epoch 5] Avg Training Time per Iter: 49.50 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 295.09 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.448452	prob:1.957676	Valid:	rec:0.236081	prob:-4.139437
+[Epoch 6] Avg Training Time per Iter: 51.76 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 293.40 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.433028	prob:1.227863	Valid:	rec:0.231357	prob:-4.712725
+[Epoch 7] Avg Training Time per Iter: 60.63 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 296.34 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.421588	prob:0.508389	Valid:	rec:0.226161	prob:-4.938557
+[Epoch 8] Avg Training Time per Iter: 66.45 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.417567	prob:-0.036192	Valid:	rec:0.224008	prob:-5.211417
+[Epoch 9] Avg Training Time per Iter: 50.68 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.414509	prob:-0.478556	Valid:	rec:0.220733	prob:-5.295027
+[Epoch 10] Avg Training Time per Iter: 53.94 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 294.32 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.411089	prob:-0.725247	Valid:	rec:0.218247	prob:-5.405435
+[Epoch 11] Avg Training Time per Iter: 48.95 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.403787	prob:-1.100463	Valid:	rec:0.216659	prob:-5.768021
+[Epoch 12] Avg Training Time per Iter: 47.52 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.399154	prob:-1.441432	Valid:	rec:0.215953	prob:-5.800412
+[Epoch 13] Avg Training Time per Iter: 66.45 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 295.48 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.397975	prob:-1.482906	Valid:	rec:0.214865	prob:-5.817709
+[Epoch 14] Avg Training Time per Iter: 67.37 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 296.04 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.393741	prob:-1.756898	Valid:	rec:0.213379	prob:-5.880036
+[Epoch 15] Avg Training Time per Iter: 68.67 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 294.61 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.395691	prob:-1.986401	Valid:	rec:0.213766	prob:-5.942539
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 1.8766884631672736
+Threshold Adjusted: 79237.25540682588
+Test	Before PA	precision:	0.3436	recall:	0.8457	f1:	0.4886	
+Test	After PA	precision:	1.0000	recall:	1.0000	f1:	1.0000	
+📈 AUC          = 0.7701
+📈 AUC (adjust) = 1.0000
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.4886
+📊 F1 (adjust)  = 1.0000
+📈 AUC          = 0.7701
+📈 AUC (adjust) = 1.0000
+Length of preds: 8394
+Length of labels: 8394
+Trainable params num: 94130
+entity 20
+[Epoch 1] Avg Training Time per Iter: 60.90 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 01/15	Train:	rec:1.229163	prob:18.950898	Valid:	rec:0.656236	prob:-0.440286
+[Epoch 2] Avg Training Time per Iter: 57.30 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 287.55 MB (0.28 GB)
+Epoch 02/15	Train:	rec:0.711269	prob:9.744837	Valid:	rec:0.555899	prob:-1.377886
+[Epoch 3] Avg Training Time per Iter: 59.24 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 298.30 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.595275	prob:6.830453	Valid:	rec:0.473210	prob:-2.201334
+[Epoch 4] Avg Training Time per Iter: 46.61 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 283.08 MB (0.28 GB)
+Epoch 04/15	Train:	rec:0.513356	prob:4.689945	Valid:	rec:0.426356	prob:-3.058169
+[Epoch 5] Avg Training Time per Iter: 47.41 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 298.84 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.475183	prob:3.062159	Valid:	rec:0.412149	prob:-3.707953
+[Epoch 6] Avg Training Time per Iter: 52.23 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 293.36 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.457792	prob:2.046902	Valid:	rec:0.407368	prob:-4.097714
+[Epoch 7] Avg Training Time per Iter: 49.05 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 281.97 MB (0.28 GB)
+Epoch 07/15	Train:	rec:0.450791	prob:1.570953	Valid:	rec:0.402203	prob:-4.333688
+[Epoch 8] Avg Training Time per Iter: 48.06 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 273.82 MB (0.27 GB)
+Epoch 08/15	Train:	rec:0.447593	prob:0.926807	Valid:	rec:0.400863	prob:-4.613547
+[Epoch 9] Avg Training Time per Iter: 48.98 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 291.51 MB (0.28 GB)
+Epoch 09/15	Train:	rec:0.441635	prob:0.467086	Valid:	rec:0.397692	prob:-4.771873
+[Epoch 10] Avg Training Time per Iter: 48.11 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.437255	prob:0.162999	Valid:	rec:0.395564	prob:-5.056349
+[Epoch 11] Avg Training Time per Iter: 55.01 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 278.84 MB (0.27 GB)
+Epoch 11/15	Train:	rec:0.434652	prob:-0.262867	Valid:	rec:0.395614	prob:-5.060655
+[Epoch 12] Avg Training Time per Iter: 63.45 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 297.81 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.433410	prob:-0.429283	Valid:	rec:0.395251	prob:-5.192673
+[Epoch 13] Avg Training Time per Iter: 59.23 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 300.17 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.433557	prob:-0.582066	Valid:	rec:0.394478	prob:-5.268676
+[Epoch 14] Avg Training Time per Iter: 63.78 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 295.09 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.431377	prob:-0.705246	Valid:	rec:0.393476	prob:-5.319509
+[Epoch 15] Avg Training Time per Iter: 62.88 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 300.10 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.430307	prob:-0.965723	Valid:	rec:0.393786	prob:-5.376887
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 0.8956338106103624
+Threshold Adjusted: 4260.389302916792
+Test	Before PA	precision:	0.5591	recall:	0.9630	f1:	0.7075	
+Test	After PA	precision:	1.0000	recall:	1.0000	f1:	1.0000	
+📈 AUC          = 0.6074
+📈 AUC (adjust) = 1.0000
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.7075
+📊 F1 (adjust)  = 1.0000
+📈 AUC          = 0.6074
+📈 AUC (adjust) = 1.0000
+Length of preds: 8496
+Length of labels: 8496
+Trainable params num: 94130
+entity 21
+[Epoch 1] Avg Training Time per Iter: 60.90 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 288.93 MB (0.28 GB)
+Epoch 01/15	Train:	rec:1.121347	prob:19.445142	Valid:	rec:0.592025	prob:-0.315942
+[Epoch 2] Avg Training Time per Iter: 50.88 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 295.06 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.697546	prob:10.268415	Valid:	rec:0.487931	prob:-1.082521
+[Epoch 3] Avg Training Time per Iter: 49.64 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 298.92 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.601156	prob:7.355515	Valid:	rec:0.398566	prob:-1.902653
+[Epoch 4] Avg Training Time per Iter: 51.38 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 299.59 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.530447	prob:5.228348	Valid:	rec:0.350566	prob:-2.781608
+[Epoch 5] Avg Training Time per Iter: 55.62 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 293.40 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.491318	prob:3.702475	Valid:	rec:0.327415	prob:-3.423914
+[Epoch 6] Avg Training Time per Iter: 55.06 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.472515	prob:2.605324	Valid:	rec:0.314699	prob:-3.817680
+[Epoch 7] Avg Training Time per Iter: 66.73 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.465144	prob:2.114624	Valid:	rec:0.314578	prob:-4.111261
+[Epoch 8] Avg Training Time per Iter: 68.07 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 288.89 MB (0.28 GB)
+Epoch 08/15	Train:	rec:0.460419	prob:1.426037	Valid:	rec:0.306592	prob:-4.325150
+[Epoch 9] Avg Training Time per Iter: 68.91 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 292.22 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.454710	prob:1.062498	Valid:	rec:0.305593	prob:-4.406901
+[Epoch 10] Avg Training Time per Iter: 53.73 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 293.81 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.450696	prob:0.554530	Valid:	rec:0.297421	prob:-4.726112
+[Epoch 11] Avg Training Time per Iter: 55.55 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.449514	prob:0.256734	Valid:	rec:0.301352	prob:-4.848926
+[Epoch 12] Avg Training Time per Iter: 49.53 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 292.22 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.446710	prob:0.010645	Valid:	rec:0.301362	prob:-5.010639
+[Epoch 13] Avg Training Time per Iter: 54.10 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 298.96 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.444867	prob:-0.200351	Valid:	rec:0.301151	prob:-4.874317
+[Epoch 14] Avg Training Time per Iter: 58.44 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 300.67 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.442068	prob:-0.369939	Valid:	rec:0.297111	prob:-4.919427
+[Epoch 15] Avg Training Time per Iter: 60.88 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 292.21 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.442591	prob:-0.651471	Valid:	rec:0.298128	prob:-5.125227
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 1.2113001158137884
+Threshold Adjusted: 122.55259379833443
+Test	Before PA	precision:	0.4952	recall:	0.8495	f1:	0.6257	
+Test	After PA	precision:	0.9979	recall:	1.0000	f1:	0.9989	
+📈 AUC          = 0.6555
+📈 AUC (adjust) = 0.9993
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.6257
+📊 F1 (adjust)  = 0.9989
+📈 AUC          = 0.6555
+📈 AUC (adjust) = 0.9993
+Length of preds: 8541
+Length of labels: 8541
+Trainable params num: 94130
+entity 22
+[Epoch 1] Avg Training Time per Iter: 49.21 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 292.36 MB (0.29 GB)
+Epoch 01/15	Train:	rec:1.212685	prob:17.753834	Valid:	rec:0.630835	prob:-0.212630
+[Epoch 2] Avg Training Time per Iter: 46.33 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 295.09 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.722184	prob:9.512945	Valid:	rec:0.543556	prob:-1.000675
+[Epoch 3] Avg Training Time per Iter: 46.68 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 295.50 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.642296	prob:6.725768	Valid:	rec:0.473460	prob:-1.926310
+[Epoch 4] Avg Training Time per Iter: 46.99 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 292.07 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.601728	prob:4.882974	Valid:	rec:0.405147	prob:-2.694930
+[Epoch 5] Avg Training Time per Iter: 63.49 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 290.65 MB (0.28 GB)
+Epoch 05/15	Train:	rec:0.540387	prob:3.325652	Valid:	rec:0.381017	prob:-3.484967
+[Epoch 6] Avg Training Time per Iter: 60.76 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 293.36 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.524434	prob:2.294648	Valid:	rec:0.365962	prob:-3.703822
+[Epoch 7] Avg Training Time per Iter: 57.14 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 293.35 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.503991	prob:1.699428	Valid:	rec:0.350163	prob:-3.937671
+[Epoch 8] Avg Training Time per Iter: 58.30 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 287.53 MB (0.28 GB)
+Epoch 08/15	Train:	rec:0.507277	prob:1.217878	Valid:	rec:0.340314	prob:-4.238308
+[Epoch 9] Avg Training Time per Iter: 66.14 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 298.60 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.501513	prob:0.754032	Valid:	rec:0.348888	prob:-4.301027
+[Epoch 10] Avg Training Time per Iter: 64.30 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 277.50 MB (0.27 GB)
+Epoch 10/15	Train:	rec:0.476815	prob:0.341111	Valid:	rec:0.331642	prob:-4.683262
+[Epoch 11] Avg Training Time per Iter: 66.16 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 287.55 MB (0.28 GB)
+Epoch 11/15	Train:	rec:0.479480	prob:-0.073067	Valid:	rec:0.331961	prob:-4.801723
+[Epoch 12] Avg Training Time per Iter: 62.09 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 290.35 MB (0.28 GB)
+Epoch 12/15	Train:	rec:0.471051	prob:-0.292424	Valid:	rec:0.329175	prob:-4.793790
+[Epoch 13] Avg Training Time per Iter: 54.64 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 295.09 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.471929	prob:-0.364273	Valid:	rec:0.329827	prob:-4.804862
+[Epoch 14] Avg Training Time per Iter: 46.06 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 295.20 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.481094	prob:-0.500371	Valid:	rec:0.325050	prob:-5.045208
+[Epoch 15] Avg Training Time per Iter: 46.52 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.468446	prob:-0.692723	Valid:	rec:0.330978	prob:-4.974128
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 1.9814505364736248
+Threshold Adjusted: 41.669097672577486
+Test	Before PA	precision:	0.5307	recall:	0.7218	f1:	0.6117	
+Test	After PA	precision:	0.9981	recall:	1.0000	f1:	0.9991	
+📈 AUC          = 0.6636
+📈 AUC (adjust) = 0.9994
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.6117
+📊 F1 (adjust)  = 0.9991
+📈 AUC          = 0.6636
+📈 AUC (adjust) = 0.9994
+Length of preds: 8374
+Length of labels: 8374
+Trainable params num: 94130
+entity 23
+[Epoch 1] Avg Training Time per Iter: 46.45 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 01/15	Train:	rec:1.309892	prob:15.974450	Valid:	rec:0.555021	prob:-0.130598
+[Epoch 2] Avg Training Time per Iter: 45.56 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 295.09 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.787341	prob:8.997352	Valid:	rec:0.461057	prob:-0.848175
+[Epoch 3] Avg Training Time per Iter: 49.46 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 293.41 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.656303	prob:6.387427	Valid:	rec:0.352461	prob:-1.728867
+[Epoch 4] Avg Training Time per Iter: 47.82 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 292.65 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.567341	prob:4.735170	Valid:	rec:0.280823	prob:-2.676768
+[Epoch 5] Avg Training Time per Iter: 49.70 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 299.59 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.509329	prob:3.007126	Valid:	rec:0.233601	prob:-3.551655
+[Epoch 6] Avg Training Time per Iter: 48.76 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 293.35 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.481793	prob:1.869896	Valid:	rec:0.219044	prob:-3.966182
+[Epoch 7] Avg Training Time per Iter: 47.74 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 295.09 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.468547	prob:1.222396	Valid:	rec:0.207075	prob:-4.302783
+[Epoch 8] Avg Training Time per Iter: 53.21 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 293.36 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.459241	prob:0.684468	Valid:	rec:0.199304	prob:-4.696149
+[Epoch 9] Avg Training Time per Iter: 60.49 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.452931	prob:0.143074	Valid:	rec:0.195808	prob:-4.867845
+[Epoch 10] Avg Training Time per Iter: 48.10 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.448014	prob:-0.183893	Valid:	rec:0.191725	prob:-5.151886
+[Epoch 11] Avg Training Time per Iter: 48.33 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.445532	prob:-0.574349	Valid:	rec:0.190727	prob:-5.351167
+[Epoch 12] Avg Training Time per Iter: 57.39 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.443677	prob:-0.849704	Valid:	rec:0.189852	prob:-5.456112
+[Epoch 13] Avg Training Time per Iter: 66.89 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 298.35 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.442136	prob:-1.013337	Valid:	rec:0.188820	prob:-5.473017
+[Epoch 14] Avg Training Time per Iter: 61.02 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 288.90 MB (0.28 GB)
+Epoch 14/15	Train:	rec:0.441176	prob:-1.247578	Valid:	rec:0.187972	prob:-5.659711
+[Epoch 15] Avg Training Time per Iter: 54.39 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 294.37 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.439157	prob:-1.373804	Valid:	rec:0.186096	prob:-5.671631
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 2.547595049890055
+Threshold Adjusted: 26.0328969067915
+Test	Before PA	precision:	0.0403	recall:	0.8091	f1:	0.0768	
+Test	After PA	precision:	0.5820	recall:	1.0000	f1:	0.7358	
+📈 AUC          = 0.7671
+📈 AUC (adjust) = 0.9949
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.0768
+📊 F1 (adjust)  = 0.7358
+📈 AUC          = 0.7671
+📈 AUC (adjust) = 0.9949
+Length of preds: 7815
+Length of labels: 7815
+Trainable params num: 94130
+entity 24
+[Epoch 1] Avg Training Time per Iter: 62.89 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 01/15	Train:	rec:1.348150	prob:17.033977	Valid:	rec:0.472387	prob:-0.005246
+[Epoch 2] Avg Training Time per Iter: 64.38 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 294.30 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.731509	prob:9.456178	Valid:	rec:0.368984	prob:-0.808313
+[Epoch 3] Avg Training Time per Iter: 59.31 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.613337	prob:7.026054	Valid:	rec:0.293571	prob:-1.635706
+[Epoch 4] Avg Training Time per Iter: 57.87 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 298.73 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.534789	prob:5.136919	Valid:	rec:0.239861	prob:-2.544177
+[Epoch 5] Avg Training Time per Iter: 63.20 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 301.59 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.497028	prob:3.320830	Valid:	rec:0.223719	prob:-3.351212
+[Epoch 6] Avg Training Time per Iter: 53.49 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.483996	prob:2.265442	Valid:	rec:0.216944	prob:-3.885582
+[Epoch 7] Avg Training Time per Iter: 52.66 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 288.91 MB (0.28 GB)
+Epoch 07/15	Train:	rec:0.476272	prob:1.665419	Valid:	rec:0.211808	prob:-4.331356
+[Epoch 8] Avg Training Time per Iter: 51.37 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 292.17 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.468908	prob:1.195250	Valid:	rec:0.208510	prob:-4.636863
+[Epoch 9] Avg Training Time per Iter: 51.79 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 290.24 MB (0.28 GB)
+Epoch 09/15	Train:	rec:0.463734	prob:0.567863	Valid:	rec:0.203328	prob:-4.922004
+[Epoch 10] Avg Training Time per Iter: 52.70 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 297.10 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.459513	prob:0.143482	Valid:	rec:0.200299	prob:-5.133040
+[Epoch 11] Avg Training Time per Iter: 52.01 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 287.54 MB (0.28 GB)
+Epoch 11/15	Train:	rec:0.456911	prob:-0.144476	Valid:	rec:0.200038	prob:-5.337066
+[Epoch 12] Avg Training Time per Iter: 52.56 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 296.59 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.454530	prob:-0.516962	Valid:	rec:0.198798	prob:-5.534790
+[Epoch 13] Avg Training Time per Iter: 51.28 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 292.69 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.453532	prob:-0.717987	Valid:	rec:0.197011	prob:-5.472117
+[Epoch 14] Avg Training Time per Iter: 52.10 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 291.86 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.452048	prob:-0.947133	Valid:	rec:0.196622	prob:-5.538319
+[Epoch 15] Avg Training Time per Iter: 53.79 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 294.61 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.450555	prob:-1.124923	Valid:	rec:0.195283	prob:-5.714104
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 2.146148979570509
+Threshold Adjusted: 33.579680720710016
+Test	Before PA	precision:	0.0371	recall:	0.4865	f1:	0.0689	
+Test	After PA	precision:	0.8186	recall:	1.0000	f1:	0.9002	
+📈 AUC          = 0.5957
+📈 AUC (adjust) = 0.9974
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.0689
+📊 F1 (adjust)  = 0.9002
+📈 AUC          = 0.5957
+📈 AUC (adjust) = 0.9974
+Length of preds: 8106
+Length of labels: 8106
+Trainable params num: 94130
+entity 25
+[Epoch 1] Avg Training Time per Iter: 60.29 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 01/15	Train:	rec:1.202414	prob:16.332294	Valid:	rec:0.523103	prob:-0.291438
+[Epoch 2] Avg Training Time per Iter: 54.19 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.735526	prob:8.847652	Valid:	rec:0.377154	prob:-1.175683
+[Epoch 3] Avg Training Time per Iter: 54.40 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.603421	prob:6.326679	Valid:	rec:0.309439	prob:-2.026389
+[Epoch 4] Avg Training Time per Iter: 54.91 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 293.40 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.543303	prob:4.366377	Valid:	rec:0.261733	prob:-3.110201
+[Epoch 5] Avg Training Time per Iter: 54.33 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 298.74 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.497776	prob:2.970681	Valid:	rec:0.240450	prob:-3.699656
+[Epoch 6] Avg Training Time per Iter: 52.35 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 293.41 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.484141	prob:1.800794	Valid:	rec:0.225866	prob:-4.226042
+[Epoch 7] Avg Training Time per Iter: 52.91 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.478150	prob:1.276940	Valid:	rec:0.222280	prob:-4.588673
+[Epoch 8] Avg Training Time per Iter: 51.17 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 299.51 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.463198	prob:0.666974	Valid:	rec:0.212564	prob:-4.768032
+[Epoch 9] Avg Training Time per Iter: 52.98 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 291.86 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.462475	prob:0.302096	Valid:	rec:0.208729	prob:-5.025317
+[Epoch 10] Avg Training Time per Iter: 53.28 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.459657	prob:-0.132115	Valid:	rec:0.207137	prob:-5.194231
+[Epoch 11] Avg Training Time per Iter: 51.44 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.453236	prob:-0.632947	Valid:	rec:0.206488	prob:-5.522510
+[Epoch 12] Avg Training Time per Iter: 52.28 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 288.92 MB (0.28 GB)
+Epoch 12/15	Train:	rec:0.448324	prob:-0.639269	Valid:	rec:0.204095	prob:-5.487240
+[Epoch 13] Avg Training Time per Iter: 52.97 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 293.35 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.461684	prob:-0.892657	Valid:	rec:0.201786	prob:-5.597118
+[Epoch 14] Avg Training Time per Iter: 54.43 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 293.65 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.444137	prob:-1.082261	Valid:	rec:0.201190	prob:-5.742787
+[Epoch 15] Avg Training Time per Iter: 54.73 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 298.35 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.445245	prob:-1.214871	Valid:	rec:0.198618	prob:-5.905270
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 4.663413518402897
+Threshold Adjusted: 76.5059245449805
+Test	Before PA	precision:	0.0661	recall:	0.8455	f1:	0.1226	
+Test	After PA	precision:	0.9322	recall:	1.0000	f1:	0.9649	
+📈 AUC          = 0.8393
+📈 AUC (adjust) = 0.9995
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.1226
+📊 F1 (adjust)  = 0.9649
+📈 AUC          = 0.8393
+📈 AUC (adjust) = 0.9995
+Length of preds: 7981
+Length of labels: 7981
+Trainable params num: 94130
+entity 26
+[Epoch 1] Avg Training Time per Iter: 66.54 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 295.11 MB (0.29 GB)
+Epoch 01/15	Train:	rec:1.141883	prob:15.435739	Valid:	rec:0.534409	prob:-0.271800
+[Epoch 2] Avg Training Time per Iter: 46.49 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 298.96 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.722175	prob:8.409610	Valid:	rec:0.418399	prob:-1.152632
+[Epoch 3] Avg Training Time per Iter: 46.64 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 298.68 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.614200	prob:5.730047	Valid:	rec:0.342469	prob:-2.249323
+[Epoch 4] Avg Training Time per Iter: 45.77 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.541508	prob:3.923004	Valid:	rec:0.279293	prob:-3.140292
+[Epoch 5] Avg Training Time per Iter: 46.46 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 287.54 MB (0.28 GB)
+Epoch 05/15	Train:	rec:0.502163	prob:2.295471	Valid:	rec:0.253099	prob:-3.862345
+[Epoch 6] Avg Training Time per Iter: 46.91 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 292.15 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.486808	prob:1.239559	Valid:	rec:0.247846	prob:-4.134375
+[Epoch 7] Avg Training Time per Iter: 46.73 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 293.41 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.480036	prob:0.604577	Valid:	rec:0.247233	prob:-4.498566
+[Epoch 8] Avg Training Time per Iter: 47.35 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 291.89 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.474327	prob:0.128214	Valid:	rec:0.240545	prob:-4.584816
+[Epoch 9] Avg Training Time per Iter: 46.80 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 295.50 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.470632	prob:-0.229359	Valid:	rec:0.238909	prob:-4.782482
+[Epoch 10] Avg Training Time per Iter: 47.09 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 300.90 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.466527	prob:-0.688169	Valid:	rec:0.237148	prob:-4.919117
+[Epoch 11] Avg Training Time per Iter: 47.73 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 298.35 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.463883	prob:-1.053789	Valid:	rec:0.235788	prob:-4.944415
+[Epoch 12] Avg Training Time per Iter: 48.04 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 295.48 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.462152	prob:-1.300555	Valid:	rec:0.231735	prob:-4.878606
+[Epoch 13] Avg Training Time per Iter: 52.06 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.460844	prob:-1.405806	Valid:	rec:0.233336	prob:-4.899423
+[Epoch 14] Avg Training Time per Iter: 58.24 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 292.17 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.459430	prob:-1.550188	Valid:	rec:0.236694	prob:-4.834773
+[Epoch 15] Avg Training Time per Iter: 48.46 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 292.16 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.458726	prob:-1.746602	Valid:	rec:0.237695	prob:-4.967100
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 2.3009074971545824
+Threshold Adjusted: 49.05584987007824
+Test	Before PA	precision:	0.0341	recall:	0.6167	f1:	0.0646	
+Test	After PA	precision:	0.8759	recall:	1.0000	f1:	0.9339	
+📈 AUC          = 0.6812
+📈 AUC (adjust) = 0.9990
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.0646
+📊 F1 (adjust)  = 0.9339
+📈 AUC          = 0.6812
+📈 AUC (adjust) = 0.9990
+Length of preds: 8370
+Length of labels: 8370
+Trainable params num: 94130
+entity 27
+[Epoch 1] Avg Training Time per Iter: 48.57 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 297.31 MB (0.29 GB)
+Epoch 01/15	Train:	rec:1.198325	prob:19.080950	Valid:	rec:0.540862	prob:-0.179634
+[Epoch 2] Avg Training Time per Iter: 47.14 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 293.33 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.631375	prob:10.371147	Valid:	rec:0.418693	prob:-0.831503
+[Epoch 3] Avg Training Time per Iter: 46.34 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 291.84 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.512045	prob:7.393546	Valid:	rec:0.339981	prob:-1.689590
+[Epoch 4] Avg Training Time per Iter: 44.88 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 296.34 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.434682	prob:5.499227	Valid:	rec:0.270872	prob:-2.500831
+[Epoch 5] Avg Training Time per Iter: 47.39 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 295.03 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.390255	prob:3.778601	Valid:	rec:0.245196	prob:-3.154195
+[Epoch 6] Avg Training Time per Iter: 45.62 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 291.30 MB (0.28 GB)
+Epoch 06/15	Train:	rec:0.366662	prob:2.738159	Valid:	rec:0.233804	prob:-3.659968
+[Epoch 7] Avg Training Time per Iter: 46.06 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 295.09 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.354310	prob:1.935556	Valid:	rec:0.225524	prob:-3.866181
+[Epoch 8] Avg Training Time per Iter: 46.21 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 294.17 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.345655	prob:1.408318	Valid:	rec:0.217515	prob:-4.105461
+[Epoch 9] Avg Training Time per Iter: 47.24 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 299.73 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.337418	prob:0.874122	Valid:	rec:0.212829	prob:-4.344551
+[Epoch 10] Avg Training Time per Iter: 47.22 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 292.15 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.333322	prob:0.286639	Valid:	rec:0.206999	prob:-4.629379
+[Epoch 11] Avg Training Time per Iter: 48.34 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.328764	prob:0.028835	Valid:	rec:0.205703	prob:-4.700360
+[Epoch 12] Avg Training Time per Iter: 47.04 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 298.35 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.323999	prob:-0.178291	Valid:	rec:0.204191	prob:-4.905459
+[Epoch 13] Avg Training Time per Iter: 53.36 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 294.20 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.325745	prob:-0.380280	Valid:	rec:0.203088	prob:-5.096081
+[Epoch 14] Avg Training Time per Iter: 49.84 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 298.84 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.321596	prob:-0.586682	Valid:	rec:0.201323	prob:-5.023048
+[Epoch 15] Avg Training Time per Iter: 52.93 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 294.09 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.320388	prob:-0.758587	Valid:	rec:0.200065	prob:-5.209633
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 2.632172364660248
+Threshold Adjusted: 440.4623725333354
+Test	Before PA	precision:	0.0199	recall:	0.9750	f1:	0.0389	
+Test	After PA	precision:	0.7273	recall:	1.0000	f1:	0.8421	
+📈 AUC          = 0.8542
+📈 AUC (adjust) = 0.9990
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.0389
+📊 F1 (adjust)  = 0.8421
+📈 AUC          = 0.8542
+📈 AUC (adjust) = 0.9990
+Length of preds: 7262
+Length of labels: 7262
+Trainable params num: 94130
+entity 28
+[Epoch 1] Avg Training Time per Iter: 48.76 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 283.05 MB (0.28 GB)
+Epoch 01/15	Train:	rec:1.271985	prob:17.883135	Valid:	rec:0.769417	prob:0.066806
+[Epoch 2] Avg Training Time per Iter: 61.05 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 299.74 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.635310	prob:9.722063	Valid:	rec:0.675318	prob:-0.877086
+[Epoch 3] Avg Training Time per Iter: 52.23 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 299.59 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.530445	prob:7.124120	Valid:	rec:0.599767	prob:-1.760822
+[Epoch 4] Avg Training Time per Iter: 49.23 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 276.87 MB (0.27 GB)
+Epoch 04/15	Train:	rec:0.458213	prob:5.160451	Valid:	rec:0.538254	prob:-2.659722
+[Epoch 5] Avg Training Time per Iter: 48.91 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 290.26 MB (0.28 GB)
+Epoch 05/15	Train:	rec:0.412434	prob:3.700640	Valid:	rec:0.495791	prob:-3.359318
+[Epoch 6] Avg Training Time per Iter: 50.72 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 294.08 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.387182	prob:2.668108	Valid:	rec:0.477876	prob:-3.851420
+[Epoch 7] Avg Training Time per Iter: 49.93 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 299.59 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.373126	prob:2.082929	Valid:	rec:0.468654	prob:-4.127938
+[Epoch 8] Avg Training Time per Iter: 52.71 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.360924	prob:1.473446	Valid:	rec:0.456580	prob:-4.406689
+[Epoch 9] Avg Training Time per Iter: 56.77 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.352323	prob:0.989639	Valid:	rec:0.454459	prob:-4.614832
+[Epoch 10] Avg Training Time per Iter: 54.30 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 291.31 MB (0.28 GB)
+Epoch 10/15	Train:	rec:0.346119	prob:0.565817	Valid:	rec:0.445517	prob:-4.781695
+[Epoch 11] Avg Training Time per Iter: 61.33 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 300.70 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.340800	prob:0.206312	Valid:	rec:0.440765	prob:-5.018750
+[Epoch 12] Avg Training Time per Iter: 63.97 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 282.06 MB (0.28 GB)
+Epoch 12/15	Train:	rec:0.338851	prob:-0.013273	Valid:	rec:0.438535	prob:-5.024083
+[Epoch 13] Avg Training Time per Iter: 62.94 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 296.34 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.336045	prob:-0.187129	Valid:	rec:0.438255	prob:-5.261859
+[Epoch 14] Avg Training Time per Iter: 50.95 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 276.89 MB (0.27 GB)
+Epoch 14/15	Train:	rec:0.335355	prob:-0.353519	Valid:	rec:0.438343	prob:-5.187081
+[Epoch 15] Avg Training Time per Iter: 48.03 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 297.51 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.332795	prob:-0.524401	Valid:	rec:0.436943	prob:-5.379870
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 2.983814087829639
+Threshold Adjusted: 26.007277235682423
+Test	Before PA	precision:	0.0250	recall:	0.9400	f1:	0.0488	
+Test	After PA	precision:	0.4545	recall:	1.0000	f1:	0.6250	
+📈 AUC          = 0.8476
+📈 AUC (adjust) = 0.9960
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.0488
+📊 F1 (adjust)  = 0.6250
+📈 AUC          = 0.8476
+📈 AUC (adjust) = 0.9960
+Length of preds: 7529
+Length of labels: 7529
+Trainable params num: 94130
+entity 29
+[Epoch 1] Avg Training Time per Iter: 49.12 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 01/15	Train:	rec:1.069883	prob:17.470530	Valid:	rec:0.732342	prob:-0.277383
+[Epoch 2] Avg Training Time per Iter: 46.91 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 295.10 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.587633	prob:9.224555	Valid:	rec:0.619236	prob:-1.164144
+[Epoch 3] Avg Training Time per Iter: 47.39 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 293.41 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.486313	prob:6.352430	Valid:	rec:0.535731	prob:-2.048721
+[Epoch 4] Avg Training Time per Iter: 49.11 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 293.69 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.419558	prob:4.493961	Valid:	rec:0.469129	prob:-2.937353
+[Epoch 5] Avg Training Time per Iter: 49.65 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 293.68 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.367202	prob:2.941171	Valid:	rec:0.438032	prob:-3.537100
+[Epoch 6] Avg Training Time per Iter: 47.71 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 267.15 MB (0.26 GB)
+Epoch 06/15	Train:	rec:0.350243	prob:2.094453	Valid:	rec:0.436136	prob:-3.927832
+[Epoch 7] Avg Training Time per Iter: 48.28 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 293.16 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.337813	prob:1.377899	Valid:	rec:0.425785	prob:-4.153707
+[Epoch 8] Avg Training Time per Iter: 47.44 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 288.90 MB (0.28 GB)
+Epoch 08/15	Train:	rec:0.338851	prob:0.994868	Valid:	rec:0.415015	prob:-4.336099
+[Epoch 9] Avg Training Time per Iter: 48.13 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 299.36 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.325694	prob:0.459615	Valid:	rec:0.413019	prob:-4.341835
+[Epoch 10] Avg Training Time per Iter: 49.69 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 292.35 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.319543	prob:0.021949	Valid:	rec:0.409417	prob:-4.658695
+[Epoch 11] Avg Training Time per Iter: 48.36 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.317837	prob:-0.307747	Valid:	rec:0.406908	prob:-4.945276
+[Epoch 12] Avg Training Time per Iter: 48.76 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 298.97 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.319385	prob:-0.499561	Valid:	rec:0.404620	prob:-4.927753
+[Epoch 13] Avg Training Time per Iter: 48.11 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 292.36 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.313491	prob:-0.737245	Valid:	rec:0.404214	prob:-5.124952
+[Epoch 14] Avg Training Time per Iter: 48.90 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 275.78 MB (0.27 GB)
+Epoch 14/15	Train:	rec:0.313633	prob:-0.965158	Valid:	rec:0.401954	prob:-5.146318
+[Epoch 15] Avg Training Time per Iter: 51.39 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 296.17 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.313391	prob:-1.006639	Valid:	rec:0.398838	prob:-5.154616
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 53.60318588841394
+Threshold Adjusted: 81.8473253984915
+Test	Before PA	precision:	0.1765	recall:	0.0375	f1:	0.0619	
+Test	After PA	precision:	0.9091	recall:	1.0000	f1:	0.9524	
+📈 AUC          = 0.5178
+📈 AUC (adjust) = 0.9995
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.0619
+📊 F1 (adjust)  = 0.9524
+📈 AUC          = 0.5178
+📈 AUC (adjust) = 0.9995
+Length of preds: 7785
+Length of labels: 7785
+Trainable params num: 94130
+entity 30
+[Epoch 1] Avg Training Time per Iter: 49.53 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 295.11 MB (0.29 GB)
+Epoch 01/15	Train:	rec:1.141146	prob:18.122901	Valid:	rec:0.646530	prob:-0.216518
+[Epoch 2] Avg Training Time per Iter: 46.04 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 263.37 MB (0.26 GB)
+Epoch 02/15	Train:	rec:0.718428	prob:9.323464	Valid:	rec:0.553584	prob:-1.056874
+[Epoch 3] Avg Training Time per Iter: 46.77 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 288.92 MB (0.28 GB)
+Epoch 03/15	Train:	rec:0.681464	prob:6.734713	Valid:	rec:0.495466	prob:-1.959573
+[Epoch 4] Avg Training Time per Iter: 48.30 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 297.50 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.576849	prob:5.031683	Valid:	rec:0.417725	prob:-2.748250
+[Epoch 5] Avg Training Time per Iter: 48.64 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 275.84 MB (0.27 GB)
+Epoch 05/15	Train:	rec:0.519627	prob:3.250478	Valid:	rec:0.358721	prob:-3.383087
+[Epoch 6] Avg Training Time per Iter: 48.17 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 298.35 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.494094	prob:2.268287	Valid:	rec:0.333596	prob:-3.624826
+[Epoch 7] Avg Training Time per Iter: 47.23 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 300.37 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.498819	prob:1.744568	Valid:	rec:0.318631	prob:-4.111129
+[Epoch 8] Avg Training Time per Iter: 47.47 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.444339	prob:1.124519	Valid:	rec:0.307057	prob:-4.253801
+[Epoch 9] Avg Training Time per Iter: 47.01 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 292.71 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.436302	prob:0.732965	Valid:	rec:0.295690	prob:-4.530622
+[Epoch 10] Avg Training Time per Iter: 50.34 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 296.08 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.429023	prob:0.298622	Valid:	rec:0.289935	prob:-4.843143
+[Epoch 11] Avg Training Time per Iter: 49.45 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 298.60 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.429386	prob:-0.091858	Valid:	rec:0.289173	prob:-5.053123
+[Epoch 12] Avg Training Time per Iter: 49.76 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 296.83 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.424951	prob:-0.209518	Valid:	rec:0.286237	prob:-4.883208
+[Epoch 13] Avg Training Time per Iter: 49.11 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 301.85 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.444150	prob:-0.389090	Valid:	rec:0.284940	prob:-5.164023
+[Epoch 14] Avg Training Time per Iter: 48.31 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 301.75 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.420622	prob:-0.666276	Valid:	rec:0.283005	prob:-5.123458
+[Epoch 15] Avg Training Time per Iter: 47.47 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 288.92 MB (0.28 GB)
+Epoch 15/15	Train:	rec:0.415803	prob:-0.819396	Valid:	rec:0.281809	prob:-5.351727
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 4.043800471941666
+Threshold Adjusted: 154.60071606720012
+Test	Before PA	precision:	0.7195	recall:	0.6555	f1:	0.6860	
+Test	After PA	precision:	0.9985	recall:	1.0000	f1:	0.9992	
+📈 AUC          = 0.7584
+📈 AUC (adjust) = 0.9996
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.6860
+📊 F1 (adjust)  = 0.9992
+📈 AUC          = 0.7584
+📈 AUC (adjust) = 0.9996
+Length of preds: 7543
+Length of labels: 7543
+Trainable params num: 94130
+entity 31
+[Epoch 1] Avg Training Time per Iter: 48.36 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 292.23 MB (0.29 GB)
+Epoch 01/15	Train:	rec:1.160825	prob:17.283270	Valid:	rec:0.553455	prob:-0.490747
+[Epoch 2] Avg Training Time per Iter: 47.68 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.637160	prob:9.239557	Valid:	rec:0.425560	prob:-1.460453
+[Epoch 3] Avg Training Time per Iter: 50.01 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 284.93 MB (0.28 GB)
+Epoch 03/15	Train:	rec:0.508168	prob:6.363838	Valid:	rec:0.315718	prob:-2.577274
+[Epoch 4] Avg Training Time per Iter: 47.35 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 293.35 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.427733	prob:4.227149	Valid:	rec:0.260276	prob:-3.415552
+[Epoch 5] Avg Training Time per Iter: 48.63 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 294.39 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.392416	prob:2.562530	Valid:	rec:0.248772	prob:-4.018870
+[Epoch 6] Avg Training Time per Iter: 48.79 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 294.22 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.381095	prob:1.615635	Valid:	rec:0.241158	prob:-4.497189
+[Epoch 7] Avg Training Time per Iter: 47.76 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.374399	prob:1.081520	Valid:	rec:0.238222	prob:-4.810964
+[Epoch 8] Avg Training Time per Iter: 47.24 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 280.02 MB (0.27 GB)
+Epoch 08/15	Train:	rec:0.370660	prob:0.509294	Valid:	rec:0.235391	prob:-4.973929
+[Epoch 9] Avg Training Time per Iter: 48.61 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 289.37 MB (0.28 GB)
+Epoch 09/15	Train:	rec:0.365265	prob:0.027630	Valid:	rec:0.234443	prob:-5.288700
+[Epoch 10] Avg Training Time per Iter: 48.73 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 294.61 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.362641	prob:-0.330867	Valid:	rec:0.234223	prob:-5.452998
+[Epoch 11] Avg Training Time per Iter: 48.74 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 280.22 MB (0.27 GB)
+Epoch 11/15	Train:	rec:0.361709	prob:-0.714728	Valid:	rec:0.232794	prob:-5.578848
+[Epoch 12] Avg Training Time per Iter: 49.20 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 292.37 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.362492	prob:-0.937308	Valid:	rec:0.232476	prob:-5.646253
+[Epoch 13] Avg Training Time per Iter: 47.66 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.359251	prob:-1.082985	Valid:	rec:0.231656	prob:-5.717165
+[Epoch 14] Avg Training Time per Iter: 48.72 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 291.30 MB (0.28 GB)
+Epoch 14/15	Train:	rec:0.360621	prob:-1.241697	Valid:	rec:0.232338	prob:-5.782594
+[Epoch 15] Avg Training Time per Iter: 47.99 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.357625	prob:-1.353704	Valid:	rec:0.231251	prob:-5.946963
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 0.6011419676931273
+Threshold Adjusted: 18.14954982797848
+Test	Before PA	precision:	0.0144	recall:	0.8700	f1:	0.0283	
+Test	After PA	precision:	0.5155	recall:	1.0000	f1:	0.6803	
+📈 AUC          = 0.5800
+📈 AUC (adjust) = 0.9944
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.0283
+📊 F1 (adjust)  = 0.6803
+📈 AUC          = 0.5800
+📈 AUC (adjust) = 0.9944
+Length of preds: 8485
+Length of labels: 8485
+Trainable params num: 94130
+entity 32
+[Epoch 1] Avg Training Time per Iter: 47.92 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 298.35 MB (0.29 GB)
+Epoch 01/15	Train:	rec:1.208073	prob:19.767839	Valid:	rec:0.671762	prob:-0.271194
+[Epoch 2] Avg Training Time per Iter: 47.12 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 300.67 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.648242	prob:10.319231	Valid:	rec:0.547143	prob:-1.065823
+[Epoch 3] Avg Training Time per Iter: 47.19 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.518738	prob:7.443215	Valid:	rec:0.452570	prob:-1.931384
+[Epoch 4] Avg Training Time per Iter: 47.47 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.440151	prob:5.335862	Valid:	rec:0.386428	prob:-2.852973
+[Epoch 5] Avg Training Time per Iter: 48.47 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 298.74 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.398541	prob:3.757581	Valid:	rec:0.370769	prob:-3.597132
+[Epoch 6] Avg Training Time per Iter: 48.53 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 292.80 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.387977	prob:2.683948	Valid:	rec:0.367040	prob:-4.044789
+[Epoch 7] Avg Training Time per Iter: 50.37 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.382283	prob:2.027425	Valid:	rec:0.363260	prob:-4.340391
+[Epoch 8] Avg Training Time per Iter: 47.71 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 297.99 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.374058	prob:1.547941	Valid:	rec:0.359445	prob:-4.523804
+[Epoch 9] Avg Training Time per Iter: 50.26 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.376455	prob:1.020650	Valid:	rec:0.358062	prob:-4.834040
+[Epoch 10] Avg Training Time per Iter: 47.99 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 299.52 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.369510	prob:0.558803	Valid:	rec:0.354293	prob:-4.938500
+[Epoch 11] Avg Training Time per Iter: 46.77 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 295.68 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.369562	prob:0.168624	Valid:	rec:0.353855	prob:-5.211917
+[Epoch 12] Avg Training Time per Iter: 45.17 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.367079	prob:-0.004432	Valid:	rec:0.351453	prob:-5.232554
+[Epoch 13] Avg Training Time per Iter: 50.46 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 297.81 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.360810	prob:-0.184789	Valid:	rec:0.351374	prob:-5.226513
+[Epoch 14] Avg Training Time per Iter: 48.92 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 295.19 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.359355	prob:-0.430235	Valid:	rec:0.350675	prob:-5.380901
+[Epoch 15] Avg Training Time per Iter: 49.52 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 295.09 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.364163	prob:-0.585199	Valid:	rec:0.350259	prob:-5.408102
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 1076421737.6708984
+Threshold Adjusted: 165222406250000.0
+Test	Before PA	precision:	0.4157	recall:	0.9023	f1:	0.5692	
+Test	After PA	precision:	1.0000	recall:	1.0000	f1:	1.0000	
+📈 AUC          = 0.9126
+📈 AUC (adjust) = 1.0000
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.5692
+📊 F1 (adjust)  = 1.0000
+📈 AUC          = 0.9126
+📈 AUC (adjust) = 1.0000
+Length of preds: 7684
+Length of labels: 7684
+Trainable params num: 94130
+entity 33
+[Epoch 1] Avg Training Time per Iter: 50.06 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 290.94 MB (0.28 GB)
+Epoch 01/15	Train:	rec:1.324772	prob:17.530750	Valid:	rec:0.518309	prob:-0.205671
+[Epoch 2] Avg Training Time per Iter: 48.08 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 293.41 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.740970	prob:9.291855	Valid:	rec:0.423380	prob:-0.933433
+[Epoch 3] Avg Training Time per Iter: 47.14 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 294.36 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.624256	prob:7.045578	Valid:	rec:0.330399	prob:-1.606538
+[Epoch 4] Avg Training Time per Iter: 48.35 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.529659	prob:5.159000	Valid:	rec:0.286487	prob:-2.533030
+[Epoch 5] Avg Training Time per Iter: 47.83 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 293.40 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.487593	prob:3.527334	Valid:	rec:0.273713	prob:-3.217241
+[Epoch 6] Avg Training Time per Iter: 48.16 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 292.22 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.469045	prob:2.505519	Valid:	rec:0.270460	prob:-3.694542
+[Epoch 7] Avg Training Time per Iter: 48.50 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.463403	prob:1.862365	Valid:	rec:0.267382	prob:-4.028814
+[Epoch 8] Avg Training Time per Iter: 49.16 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 267.21 MB (0.26 GB)
+Epoch 08/15	Train:	rec:0.455668	prob:1.302353	Valid:	rec:0.264888	prob:-4.329804
+[Epoch 9] Avg Training Time per Iter: 48.54 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.453880	prob:0.983319	Valid:	rec:0.261964	prob:-4.591482
+[Epoch 10] Avg Training Time per Iter: 46.71 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.448726	prob:0.540099	Valid:	rec:0.260390	prob:-4.839659
+[Epoch 11] Avg Training Time per Iter: 47.93 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 291.31 MB (0.28 GB)
+Epoch 11/15	Train:	rec:0.444831	prob:0.202226	Valid:	rec:0.259022	prob:-5.077210
+[Epoch 12] Avg Training Time per Iter: 47.87 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 290.26 MB (0.28 GB)
+Epoch 12/15	Train:	rec:0.443920	prob:-0.066222	Valid:	rec:0.258901	prob:-5.147124
+[Epoch 13] Avg Training Time per Iter: 48.56 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.441177	prob:-0.342740	Valid:	rec:0.258385	prob:-5.270767
+[Epoch 14] Avg Training Time per Iter: 49.36 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.441788	prob:-0.400814	Valid:	rec:0.257838	prob:-5.397140
+[Epoch 15] Avg Training Time per Iter: 49.97 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.442063	prob:-0.544645	Valid:	rec:0.256808	prob:-5.461028
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 2.338675369362382
+Threshold Adjusted: 25.433862255832217
+Test	Before PA	precision:	0.0153	recall:	0.7400	f1:	0.0299	
+Test	After PA	precision:	0.3876	recall:	1.0000	f1:	0.5587	
+📈 AUC          = 0.7162
+📈 AUC (adjust) = 0.9949
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.0299
+📊 F1 (adjust)  = 0.5587
+📈 AUC          = 0.7162
+📈 AUC (adjust) = 0.9949
+Length of preds: 7808
+Length of labels: 7808
+Trainable params num: 94130
+entity 34
+[Epoch 1] Avg Training Time per Iter: 47.99 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 293.40 MB (0.29 GB)
+Epoch 01/15	Train:	rec:0.376129	prob:13.590151	Valid:	rec:0.016476	prob:-1.033880
+[Epoch 2] Avg Training Time per Iter: 48.26 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 298.35 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.045213	prob:6.716726	Valid:	rec:0.006678	prob:-2.722018
+[Epoch 3] Avg Training Time per Iter: 47.67 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 295.10 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.019768	prob:3.307219	Valid:	rec:0.005111	prob:-4.554775
+[Epoch 4] Avg Training Time per Iter: 48.26 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 274.86 MB (0.27 GB)
+Epoch 04/15	Train:	rec:0.012974	prob:0.780858	Valid:	rec:0.002738	prob:-5.428599
+[Epoch 5] Avg Training Time per Iter: 47.68 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 281.81 MB (0.28 GB)
+Epoch 05/15	Train:	rec:0.010896	prob:-0.774449	Valid:	rec:0.001962	prob:-5.847284
+[Epoch 6] Avg Training Time per Iter: 47.07 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 288.91 MB (0.28 GB)
+Epoch 06/15	Train:	rec:0.009710	prob:-2.041253	Valid:	rec:0.002630	prob:-6.385536
+[Epoch 7] Avg Training Time per Iter: 48.12 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.009453	prob:-2.657998	Valid:	rec:0.001927	prob:-6.814421
+[Epoch 8] Avg Training Time per Iter: 47.68 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 288.77 MB (0.28 GB)
+Epoch 08/15	Train:	rec:0.009215	prob:-3.141446	Valid:	rec:0.001673	prob:-6.938909
+[Epoch 9] Avg Training Time per Iter: 46.83 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.009117	prob:-3.555522	Valid:	rec:0.002124	prob:-6.814263
+[Epoch 10] Avg Training Time per Iter: 47.71 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 283.12 MB (0.28 GB)
+Epoch 10/15	Train:	rec:0.009051	prob:-3.871243	Valid:	rec:0.001927	prob:-7.113026
+[Epoch 11] Avg Training Time per Iter: 48.53 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.008948	prob:-4.256440	Valid:	rec:0.001846	prob:-7.264892
+[Epoch 12] Avg Training Time per Iter: 64.72 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.008933	prob:-4.355821	Valid:	rec:0.001852	prob:-7.219131
+[Epoch 13] Avg Training Time per Iter: 62.03 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 295.09 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.008870	prob:-4.574267	Valid:	rec:0.001798	prob:-7.288556
+[Epoch 14] Avg Training Time per Iter: 51.23 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 298.35 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.009330	prob:-4.757587	Valid:	rec:0.001757	prob:-7.450182
+[Epoch 15] Avg Training Time per Iter: 48.63 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 301.51 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.008801	prob:-4.792238	Valid:	rec:0.001861	prob:-7.238498
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 0.6690487370543399
+Threshold Adjusted: 8.27932284221261
+Test	Before PA	precision:	0.1888	recall:	0.9387	f1:	0.3144	
+Test	After PA	precision:	0.7716	recall:	1.0000	f1:	0.8711	
+📈 AUC          = 0.5261
+📈 AUC (adjust) = 0.9675
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.3144
+📊 F1 (adjust)  = 0.8711
+📈 AUC          = 0.5261
+📈 AUC (adjust) = 0.9675
+Length of preds: 8513
+Length of labels: 8513
+Trainable params num: 94130
+entity 35
+[Epoch 1] Avg Training Time per Iter: 47.87 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 293.36 MB (0.29 GB)
+Epoch 01/15	Train:	rec:1.057818	prob:15.363059	Valid:	rec:0.029218	prob:-0.817730
+[Epoch 2] Avg Training Time per Iter: 65.21 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 300.90 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.605728	prob:8.113052	Valid:	rec:0.006447	prob:-1.918817
+[Epoch 3] Avg Training Time per Iter: 63.22 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 299.71 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.509925	prob:5.402882	Valid:	rec:0.002502	prob:-3.189878
+[Epoch 4] Avg Training Time per Iter: 60.78 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.475433	prob:3.459608	Valid:	rec:0.002919	prob:-4.195494
+[Epoch 5] Avg Training Time per Iter: 62.52 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.461812	prob:1.827184	Valid:	rec:0.002631	prob:-4.795143
+[Epoch 6] Avg Training Time per Iter: 52.53 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 292.23 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.466204	prob:0.793326	Valid:	rec:0.002128	prob:-5.325407
+[Epoch 7] Avg Training Time per Iter: 47.03 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 298.76 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.473281	prob:0.253446	Valid:	rec:0.001951	prob:-5.608118
+[Epoch 8] Avg Training Time per Iter: 49.09 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 293.35 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.478523	prob:-0.154958	Valid:	rec:0.001737	prob:-5.861063
+[Epoch 9] Avg Training Time per Iter: 47.69 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.480559	prob:-0.682243	Valid:	rec:0.002093	prob:-6.174409
+[Epoch 10] Avg Training Time per Iter: 48.48 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 293.34 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.488869	prob:-0.965843	Valid:	rec:0.002160	prob:-6.277060
+[Epoch 11] Avg Training Time per Iter: 48.58 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 281.84 MB (0.28 GB)
+Epoch 11/15	Train:	rec:0.485105	prob:-1.405876	Valid:	rec:0.001611	prob:-6.617831
+[Epoch 12] Avg Training Time per Iter: 48.82 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 292.59 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.498630	prob:-1.556934	Valid:	rec:0.001676	prob:-6.765857
+[Epoch 13] Avg Training Time per Iter: 48.69 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 295.09 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.490157	prob:-1.721696	Valid:	rec:0.002066	prob:-6.655148
+[Epoch 14] Avg Training Time per Iter: 49.09 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 293.78 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.495564	prob:-1.875539	Valid:	rec:0.001744	prob:-6.785777
+[Epoch 15] Avg Training Time per Iter: 50.27 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 280.59 MB (0.27 GB)
+Epoch 15/15	Train:	rec:0.499270	prob:-2.039572	Valid:	rec:0.001446	prob:-6.971493
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 0.7217363995691058
+Threshold Adjusted: 8.028401325023871
+Test	Before PA	precision:	0.2103	recall:	0.8687	f1:	0.3386	
+Test	After PA	precision:	0.9575	recall:	1.0000	f1:	0.9783	
+📈 AUC          = 0.5174
+📈 AUC (adjust) = 0.9943
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.3386
+📊 F1 (adjust)  = 0.9783
+📈 AUC          = 0.5174
+📈 AUC (adjust) = 0.9943
+Length of preds: 8526
+Length of labels: 8526
+Trainable params num: 94130
+entity 36
+[Epoch 1] Avg Training Time per Iter: 59.93 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 293.36 MB (0.29 GB)
+Epoch 01/15	Train:	rec:1.236322	prob:20.207779	Valid:	rec:0.015128	prob:-0.872011
+[Epoch 2] Avg Training Time per Iter: 62.93 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 287.54 MB (0.28 GB)
+Epoch 02/15	Train:	rec:0.607149	prob:9.802369	Valid:	rec:0.003675	prob:-1.914182
+[Epoch 3] Avg Training Time per Iter: 61.65 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 294.58 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.534751	prob:6.914695	Valid:	rec:0.001736	prob:-2.961954
+[Epoch 4] Avg Training Time per Iter: 62.75 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 283.88 MB (0.28 GB)
+Epoch 04/15	Train:	rec:0.495330	prob:4.910643	Valid:	rec:0.001634	prob:-3.830539
+[Epoch 5] Avg Training Time per Iter: 64.32 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 295.48 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.489314	prob:3.287542	Valid:	rec:0.001099	prob:-4.533300
+[Epoch 6] Avg Training Time per Iter: 63.59 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 300.56 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.481845	prob:2.340474	Valid:	rec:0.000934	prob:-4.920140
+[Epoch 7] Avg Training Time per Iter: 63.51 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 294.06 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.480771	prob:1.743215	Valid:	rec:0.000743	prob:-5.207874
+[Epoch 8] Avg Training Time per Iter: 62.46 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 295.10 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.485677	prob:1.181767	Valid:	rec:0.000661	prob:-5.472405
+[Epoch 9] Avg Training Time per Iter: 63.59 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 278.13 MB (0.27 GB)
+Epoch 09/15	Train:	rec:0.477012	prob:0.702921	Valid:	rec:0.000859	prob:-5.606353
+[Epoch 10] Avg Training Time per Iter: 64.72 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.490348	prob:0.367543	Valid:	rec:0.000577	prob:-5.889371
+[Epoch 11] Avg Training Time per Iter: 63.23 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 299.59 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.487196	prob:0.070686	Valid:	rec:0.000617	prob:-5.963331
+[Epoch 12] Avg Training Time per Iter: 63.87 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.481942	prob:-0.148375	Valid:	rec:0.000679	prob:-6.086286
+[Epoch 13] Avg Training Time per Iter: 62.78 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 293.35 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.476418	prob:-0.359278	Valid:	rec:0.000522	prob:-6.241174
+[Epoch 14] Avg Training Time per Iter: 62.56 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 294.65 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.491439	prob:-0.516164	Valid:	rec:0.000627	prob:-6.202551
+[Epoch 15] Avg Training Time per Iter: 60.71 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 299.59 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.483080	prob:-0.636980	Valid:	rec:0.000565	prob:-6.296121
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 1193122863.7695312
+Threshold Adjusted: 94185617187500.0
+Test	Before PA	precision:	0.1124	recall:	1.0000	f1:	0.2020	
+Test	After PA	precision:	1.0000	recall:	1.0000	f1:	1.0000	
+📈 AUC          = 0.9744
+📈 AUC (adjust) = 1.0000
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.2020
+📊 F1 (adjust)  = 1.0000
+📈 AUC          = 0.9744
+📈 AUC (adjust) = 1.0000
+Length of preds: 7775
+Length of labels: 7775
+Trainable params num: 94130
+entity 37
+[Epoch 1] Avg Training Time per Iter: 60.13 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 292.26 MB (0.29 GB)
+Epoch 01/15	Train:	rec:1.301585	prob:19.324848	Valid:	rec:0.015548	prob:-0.785023
+[Epoch 2] Avg Training Time per Iter: 63.90 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 296.07 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.624974	prob:10.184442	Valid:	rec:0.003817	prob:-1.567686
+[Epoch 3] Avg Training Time per Iter: 63.50 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 299.97 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.528452	prob:7.552568	Valid:	rec:0.002730	prob:-2.249799
+[Epoch 4] Avg Training Time per Iter: 63.58 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 292.92 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.464959	prob:5.651849	Valid:	rec:0.002160	prob:-3.156161
+[Epoch 5] Avg Training Time per Iter: 63.95 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 300.20 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.424515	prob:4.195652	Valid:	rec:0.002155	prob:-3.747216
+[Epoch 6] Avg Training Time per Iter: 62.23 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 291.25 MB (0.28 GB)
+Epoch 06/15	Train:	rec:0.403540	prob:3.174821	Valid:	rec:0.001694	prob:-4.337939
+[Epoch 7] Avg Training Time per Iter: 64.37 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 302.59 MB (0.30 GB)
+Epoch 07/15	Train:	rec:0.395329	prob:2.599396	Valid:	rec:0.001779	prob:-4.482877
+[Epoch 8] Avg Training Time per Iter: 62.86 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 295.10 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.404409	prob:2.064996	Valid:	rec:0.001289	prob:-4.650843
+[Epoch 9] Avg Training Time per Iter: 63.26 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 291.92 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.438119	prob:1.628521	Valid:	rec:0.001266	prob:-4.886465
+[Epoch 10] Avg Training Time per Iter: 62.24 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 294.60 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.407827	prob:1.144340	Valid:	rec:0.000752	prob:-5.292798
+[Epoch 11] Avg Training Time per Iter: 61.52 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 292.16 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.391484	prob:0.778184	Valid:	rec:0.000716	prob:-5.432878
+[Epoch 12] Avg Training Time per Iter: 64.08 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 297.31 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.390564	prob:0.623494	Valid:	rec:0.000557	prob:-5.633904
+[Epoch 13] Avg Training Time per Iter: 64.21 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 287.54 MB (0.28 GB)
+Epoch 13/15	Train:	rec:0.392101	prob:0.533707	Valid:	rec:0.000711	prob:-5.506906
+[Epoch 14] Avg Training Time per Iter: 62.14 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 292.44 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.394209	prob:0.245965	Valid:	rec:0.000502	prob:-5.762731
+[Epoch 15] Avg Training Time per Iter: 62.60 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 293.35 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.429868	prob:0.186544	Valid:	rec:0.000619	prob:-5.608080
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 7540925781250.0
+Threshold Adjusted: 7540925781250.0
+Test	Before PA	precision:	1.0000	recall:	0.7986	f1:	0.8880	
+Test	After PA	precision:	1.0000	recall:	1.0000	f1:	1.0000	
+📈 AUC          = 0.8993
+📈 AUC (adjust) = 1.0000
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.8880
+📊 F1 (adjust)  = 1.0000
+📈 AUC          = 0.8993
+📈 AUC (adjust) = 1.0000
+Length of preds: 7307
+Length of labels: 7307
+Trainable params num: 94130
+entity 38
+[Epoch 1] Avg Training Time per Iter: 61.08 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 298.13 MB (0.29 GB)
+Epoch 01/15	Train:	rec:0.931433	prob:18.174114	Valid:	rec:0.060125	prob:-0.810307
+[Epoch 2] Avg Training Time per Iter: 62.31 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 280.56 MB (0.27 GB)
+Epoch 02/15	Train:	rec:0.565050	prob:9.200475	Valid:	rec:0.021905	prob:-1.956825
+[Epoch 3] Avg Training Time per Iter: 64.17 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 300.50 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.481060	prob:6.601020	Valid:	rec:0.008335	prob:-3.153494
+[Epoch 4] Avg Training Time per Iter: 61.06 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.425783	prob:4.351229	Valid:	rec:0.005712	prob:-4.092753
+[Epoch 5] Avg Training Time per Iter: 62.67 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 291.31 MB (0.28 GB)
+Epoch 05/15	Train:	rec:0.397150	prob:2.821420	Valid:	rec:0.003584	prob:-4.638638
+[Epoch 6] Avg Training Time per Iter: 63.73 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.391568	prob:1.670098	Valid:	rec:0.003739	prob:-5.144038
+[Epoch 7] Avg Training Time per Iter: 63.13 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 293.37 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.389662	prob:1.120184	Valid:	rec:0.003674	prob:-5.458223
+[Epoch 8] Avg Training Time per Iter: 61.68 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 291.90 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.388785	prob:0.486672	Valid:	rec:0.003952	prob:-5.619665
+[Epoch 9] Avg Training Time per Iter: 63.05 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 295.09 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.392792	prob:0.144039	Valid:	rec:0.002988	prob:-5.834612
+[Epoch 10] Avg Training Time per Iter: 62.86 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.401800	prob:-0.254371	Valid:	rec:0.002889	prob:-5.989762
+[Epoch 11] Avg Training Time per Iter: 63.05 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 288.90 MB (0.28 GB)
+Epoch 11/15	Train:	rec:0.407957	prob:-0.711903	Valid:	rec:0.002728	prob:-6.270601
+[Epoch 12] Avg Training Time per Iter: 63.92 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 292.17 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.402639	prob:-0.835752	Valid:	rec:0.002720	prob:-6.282256
+[Epoch 13] Avg Training Time per Iter: 62.48 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.405596	prob:-1.048624	Valid:	rec:0.002621	prob:-6.347500
+[Epoch 14] Avg Training Time per Iter: 61.67 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 278.16 MB (0.27 GB)
+Epoch 14/15	Train:	rec:0.415180	prob:-1.233733	Valid:	rec:0.002413	prob:-6.399227
+[Epoch 15] Avg Training Time per Iter: 64.25 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 295.10 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.411502	prob:-1.457852	Valid:	rec:0.002663	prob:-6.514669
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 2.376448686418359
+Threshold Adjusted: 22.126438517058958
+Test	Before PA	precision:	0.7981	recall:	0.5860	f1:	0.6758	
+Test	After PA	precision:	0.9891	recall:	1.0000	f1:	0.9945	
+📈 AUC          = 0.7546
+📈 AUC (adjust) = 0.9972
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.6758
+📊 F1 (adjust)  = 0.9945
+📈 AUC          = 0.7546
+📈 AUC (adjust) = 0.9972
+Length of preds: 8527
+Length of labels: 8527
+Trainable params num: 94130
+entity 39
+[Epoch 1] Avg Training Time per Iter: 58.55 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 01/15	Train:	rec:0.913531	prob:18.616903	Valid:	rec:0.031881	prob:-0.743256
+[Epoch 2] Avg Training Time per Iter: 60.75 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 291.32 MB (0.28 GB)
+Epoch 02/15	Train:	rec:0.513326	prob:9.489068	Valid:	rec:0.014479	prob:-1.670083
+[Epoch 3] Avg Training Time per Iter: 64.27 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 293.99 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.419518	prob:6.664920	Valid:	rec:0.005966	prob:-2.668937
+[Epoch 4] Avg Training Time per Iter: 63.89 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 299.59 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.378322	prob:4.639745	Valid:	rec:0.003008	prob:-3.692860
+[Epoch 5] Avg Training Time per Iter: 62.67 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.364752	prob:3.175821	Valid:	rec:0.003391	prob:-4.364118
+[Epoch 6] Avg Training Time per Iter: 62.79 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 292.15 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.358438	prob:2.210613	Valid:	rec:0.003482	prob:-4.783193
+[Epoch 7] Avg Training Time per Iter: 63.05 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 294.21 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.361729	prob:1.614638	Valid:	rec:0.003624	prob:-5.063090
+[Epoch 8] Avg Training Time per Iter: 63.29 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 300.63 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.361118	prob:1.107879	Valid:	rec:0.003331	prob:-5.266642
+[Epoch 9] Avg Training Time per Iter: 64.74 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.364316	prob:0.707507	Valid:	rec:0.003626	prob:-5.496645
+[Epoch 10] Avg Training Time per Iter: 63.51 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 294.02 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.365025	prob:0.264003	Valid:	rec:0.002635	prob:-5.695393
+[Epoch 11] Avg Training Time per Iter: 62.29 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 300.45 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.364057	prob:-0.084691	Valid:	rec:0.002826	prob:-5.847318
+[Epoch 12] Avg Training Time per Iter: 62.63 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 293.40 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.366317	prob:-0.220181	Valid:	rec:0.003106	prob:-5.811261
+[Epoch 13] Avg Training Time per Iter: 63.34 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 297.55 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.365129	prob:-0.433438	Valid:	rec:0.002515	prob:-6.040045
+[Epoch 14] Avg Training Time per Iter: 64.37 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 287.54 MB (0.28 GB)
+Epoch 14/15	Train:	rec:0.369135	prob:-0.631499	Valid:	rec:0.002725	prob:-6.036842
+[Epoch 15] Avg Training Time per Iter: 61.10 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.370201	prob:-0.834712	Valid:	rec:0.002533	prob:-6.049915
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 29.48902529804596
+Threshold Adjusted: 742438.2416536104
+Test	Before PA	precision:	0.2900	recall:	0.9667	f1:	0.4462	
+Test	After PA	precision:	1.0000	recall:	1.0000	f1:	1.0000	
+📈 AUC          = 0.9786
+📈 AUC (adjust) = 1.0000
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.4462
+📊 F1 (adjust)  = 1.0000
+📈 AUC          = 0.9786
+📈 AUC (adjust) = 1.0000
+Length of preds: 7533
+Length of labels: 7533
+Trainable params num: 94130
+entity 40
+[Epoch 1] Avg Training Time per Iter: 59.75 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 01/15	Train:	rec:0.904468	prob:15.965992	Valid:	rec:0.021105	prob:-0.728532
+[Epoch 2] Avg Training Time per Iter: 58.92 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 292.11 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.560807	prob:8.421269	Valid:	rec:0.005794	prob:-1.784062
+[Epoch 3] Avg Training Time per Iter: 61.15 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.494123	prob:5.541300	Valid:	rec:0.002994	prob:-3.120609
+[Epoch 4] Avg Training Time per Iter: 63.23 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 295.18 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.455883	prob:3.214270	Valid:	rec:0.002968	prob:-4.379967
+[Epoch 5] Avg Training Time per Iter: 61.21 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 295.09 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.447820	prob:1.454830	Valid:	rec:0.002239	prob:-5.082670
+[Epoch 6] Avg Training Time per Iter: 60.59 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.447425	prob:0.205944	Valid:	rec:0.002342	prob:-5.610475
+[Epoch 7] Avg Training Time per Iter: 61.98 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 292.38 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.442537	prob:-0.401879	Valid:	rec:0.002518	prob:-5.990251
+[Epoch 8] Avg Training Time per Iter: 63.38 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.446336	prob:-0.928051	Valid:	rec:0.001927	prob:-6.371803
+[Epoch 9] Avg Training Time per Iter: 60.51 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 295.09 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.444637	prob:-1.439642	Valid:	rec:0.001800	prob:-6.464210
+[Epoch 10] Avg Training Time per Iter: 63.11 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 291.75 MB (0.28 GB)
+Epoch 10/15	Train:	rec:0.444016	prob:-1.917472	Valid:	rec:0.002014	prob:-6.714301
+[Epoch 11] Avg Training Time per Iter: 51.83 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.444082	prob:-2.257244	Valid:	rec:0.001868	prob:-6.900988
+[Epoch 12] Avg Training Time per Iter: 47.49 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 293.40 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.442872	prob:-2.523888	Valid:	rec:0.001749	prob:-7.098316
+[Epoch 13] Avg Training Time per Iter: 49.52 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 295.52 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.441294	prob:-2.655007	Valid:	rec:0.001740	prob:-7.163948
+[Epoch 14] Avg Training Time per Iter: 49.52 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 298.13 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.441298	prob:-2.882227	Valid:	rec:0.001653	prob:-7.152291
+[Epoch 15] Avg Training Time per Iter: 48.30 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 298.35 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.444984	prob:-2.995538	Valid:	rec:0.001718	prob:-7.238783
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 25.89939464812589
+Threshold Adjusted: 72.05718020925862
+Test	Before PA	precision:	0.7273	recall:	0.9231	f1:	0.8136	
+Test	After PA	precision:	0.9579	recall:	1.0000	f1:	0.9785	
+📈 AUC          = 0.9577
+📈 AUC (adjust) = 0.9995
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.8136
+📊 F1 (adjust)  = 0.9785
+📈 AUC          = 0.9577
+📈 AUC (adjust) = 0.9995
+Length of preds: 8480
+Length of labels: 8480
+Trainable params num: 94130
+entity 41
+[Epoch 1] Avg Training Time per Iter: 48.96 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 279.98 MB (0.27 GB)
+Epoch 01/15	Train:	rec:0.666656	prob:16.339998	Valid:	rec:0.152367	prob:-0.679409
+[Epoch 2] Avg Training Time per Iter: 47.29 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 301.54 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.283498	prob:8.314043	Valid:	rec:0.122305	prob:-1.692143
+[Epoch 3] Avg Training Time per Iter: 56.69 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.235679	prob:5.307681	Valid:	rec:0.125055	prob:-2.808426
+[Epoch 4] Avg Training Time per Iter: 62.63 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.210052	prob:3.061799	Valid:	rec:0.112398	prob:-3.994688
+[Epoch 5] Avg Training Time per Iter: 63.84 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 288.90 MB (0.28 GB)
+Epoch 05/15	Train:	rec:0.197286	prob:1.399035	Valid:	rec:0.116271	prob:-4.471944
+[Epoch 6] Avg Training Time per Iter: 61.56 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 299.59 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.192001	prob:0.273869	Valid:	rec:0.119894	prob:-4.989978
+[Epoch 7] Avg Training Time per Iter: 63.98 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.192949	prob:-0.351509	Valid:	rec:0.119318	prob:-5.263026
+[Epoch 8] Avg Training Time per Iter: 63.98 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.191235	prob:-0.879965	Valid:	rec:0.117597	prob:-5.609991
+[Epoch 9] Avg Training Time per Iter: 63.97 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.193177	prob:-1.288351	Valid:	rec:0.118545	prob:-5.645809
+[Epoch 10] Avg Training Time per Iter: 62.55 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 298.92 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.194206	prob:-1.620126	Valid:	rec:0.122442	prob:-5.723343
+[Epoch 11] Avg Training Time per Iter: 62.18 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 277.91 MB (0.27 GB)
+Epoch 11/15	Train:	rec:0.195451	prob:-1.978449	Valid:	rec:0.120252	prob:-6.026969
+[Epoch 12] Avg Training Time per Iter: 63.58 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 291.08 MB (0.28 GB)
+Epoch 12/15	Train:	rec:0.194372	prob:-2.241080	Valid:	rec:0.117904	prob:-6.239639
+[Epoch 13] Avg Training Time per Iter: 63.98 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 298.35 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.195437	prob:-2.362271	Valid:	rec:0.114170	prob:-6.245070
+[Epoch 14] Avg Training Time per Iter: 62.61 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 299.59 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.198362	prob:-2.485912	Valid:	rec:0.120274	prob:-6.353259
+[Epoch 15] Avg Training Time per Iter: 62.65 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 295.70 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.196624	prob:-2.666182	Valid:	rec:0.113372	prob:-6.468284
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 1.4869943400067511
+Threshold Adjusted: 3.113611267161105
+Test	Before PA	precision:	0.0165	recall:	0.8833	f1:	0.0324	
+Test	After PA	precision:	0.1293	recall:	1.0000	f1:	0.2290	
+📈 AUC          = 0.7247
+📈 AUC (adjust) = 0.9722
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.0324
+📊 F1 (adjust)  = 0.2290
+📈 AUC          = 0.7247
+📈 AUC (adjust) = 0.9722
+Length of preds: 7332
+Length of labels: 7332
+Trainable params num: 94130
+entity 42
+[Epoch 1] Avg Training Time per Iter: 53.83 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 181.96 MB (0.18 GB)
+Epoch 01/15	Train:	rec:1.755861	prob:25.684780	Valid:	rec:0.250318	prob:0.178412
+[Epoch 2] Avg Training Time per Iter: 54.75 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 251.67 MB (0.25 GB)
+Epoch 02/15	Train:	rec:0.531964	prob:18.790169	Valid:	rec:0.134968	prob:0.000958
+[Epoch 3] Avg Training Time per Iter: 52.76 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 234.46 MB (0.23 GB)
+Epoch 03/15	Train:	rec:0.313379	prob:15.766540	Valid:	rec:0.063143	prob:-0.184841
+[Epoch 4] Avg Training Time per Iter: 57.67 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 234.76 MB (0.23 GB)
+Epoch 04/15	Train:	rec:0.195089	prob:14.584241	Valid:	rec:0.032785	prob:-0.296578
+[Epoch 5] Avg Training Time per Iter: 52.60 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 291.65 MB (0.28 GB)
+Epoch 05/15	Train:	rec:0.145684	prob:13.356501	Valid:	rec:0.021955	prob:-0.400919
+[Epoch 6] Avg Training Time per Iter: 58.55 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 293.40 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.117576	prob:12.973238	Valid:	rec:0.022363	prob:-0.447965
+[Epoch 7] Avg Training Time per Iter: 61.93 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 268.61 MB (0.26 GB)
+Epoch 07/15	Train:	rec:0.112813	prob:12.002508	Valid:	rec:0.026596	prob:-0.494238
+[Epoch 8] Avg Training Time per Iter: 55.25 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 298.35 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.117070	prob:11.822657	Valid:	rec:0.033012	prob:-0.544171
+[Epoch 9] Avg Training Time per Iter: 58.78 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 275.87 MB (0.27 GB)
+Epoch 09/15	Train:	rec:0.118581	prob:11.277020	Valid:	rec:0.028002	prob:-0.606017
+[Epoch 10] Avg Training Time per Iter: 53.81 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 225.30 MB (0.22 GB)
+Epoch 10/15	Train:	rec:0.101434	prob:10.908739	Valid:	rec:0.018091	prob:-0.675895
+[Epoch 11] Avg Training Time per Iter: 54.65 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 243.70 MB (0.24 GB)
+Epoch 11/15	Train:	rec:0.086115	prob:10.310525	Valid:	rec:0.014250	prob:-0.710147
+[Epoch 12] Avg Training Time per Iter: 56.01 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 265.18 MB (0.26 GB)
+Epoch 12/15	Train:	rec:0.076789	prob:10.225266	Valid:	rec:0.011830	prob:-0.745588
+[Epoch 13] Avg Training Time per Iter: 61.45 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 276.10 MB (0.27 GB)
+Epoch 13/15	Train:	rec:0.072021	prob:10.307953	Valid:	rec:0.010436	prob:-0.784070
+[Epoch 14] Avg Training Time per Iter: 56.80 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 212.64 MB (0.21 GB)
+Epoch 14/15	Train:	rec:0.067601	prob:10.522196	Valid:	rec:0.009233	prob:-0.824028
+[Epoch 15] Avg Training Time per Iter: 52.06 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 170.68 MB (0.17 GB)
+Epoch 15/15	Train:	rec:0.064644	prob:10.070623	Valid:	rec:0.008152	prob:-0.862819
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 4.185646386117675
+Threshold Adjusted: 3431189537.04834
+Test	Before PA	precision:	0.8491	recall:	0.9580	f1:	0.9003	
+Test	After PA	precision:	0.9225	recall:	1.0000	f1:	0.9597	
+📈 AUC          = 0.9343
+📈 AUC (adjust) = 0.9780
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.9003
+📊 F1 (adjust)  = 0.9597
+📈 AUC          = 0.9343
+📈 AUC (adjust) = 0.9780
+Length of preds: 7819
+Length of labels: 7819
+Trainable params num: 94130
+entity 43
+[Epoch 1] Avg Training Time per Iter: 61.83 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 296.71 MB (0.29 GB)
+Epoch 01/15	Train:	rec:1.076622	prob:18.198886	Valid:	rec:0.018547	prob:-0.469552
+[Epoch 2] Avg Training Time per Iter: 58.62 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 287.53 MB (0.28 GB)
+Epoch 02/15	Train:	rec:0.438885	prob:9.466667	Valid:	rec:0.005693	prob:-1.303348
+[Epoch 3] Avg Training Time per Iter: 48.55 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 292.15 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.374990	prob:6.721906	Valid:	rec:0.002881	prob:-2.352783
+[Epoch 4] Avg Training Time per Iter: 48.72 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.344974	prob:4.777865	Valid:	rec:0.002393	prob:-3.587953
+[Epoch 5] Avg Training Time per Iter: 47.42 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 292.15 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.336947	prob:3.146405	Valid:	rec:0.002100	prob:-4.035240
+[Epoch 6] Avg Training Time per Iter: 48.45 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 290.25 MB (0.28 GB)
+Epoch 06/15	Train:	rec:0.335368	prob:1.942971	Valid:	rec:0.001687	prob:-4.764741
+[Epoch 7] Avg Training Time per Iter: 47.89 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 277.92 MB (0.27 GB)
+Epoch 07/15	Train:	rec:0.343379	prob:1.311920	Valid:	rec:0.002290	prob:-5.032253
+[Epoch 8] Avg Training Time per Iter: 49.47 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 300.10 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.343723	prob:0.781925	Valid:	rec:0.002348	prob:-5.341312
+[Epoch 9] Avg Training Time per Iter: 48.18 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 295.09 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.343519	prob:0.279038	Valid:	rec:0.002125	prob:-5.550263
+[Epoch 10] Avg Training Time per Iter: 48.81 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 288.77 MB (0.28 GB)
+Epoch 10/15	Train:	rec:0.337518	prob:-0.144001	Valid:	rec:0.001970	prob:-5.723489
+[Epoch 11] Avg Training Time per Iter: 47.46 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 293.40 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.331789	prob:-0.619327	Valid:	rec:0.002183	prob:-6.029520
+[Epoch 12] Avg Training Time per Iter: 49.14 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 299.51 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.336979	prob:-0.708743	Valid:	rec:0.001884	prob:-6.029126
+[Epoch 13] Avg Training Time per Iter: 48.69 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 295.48 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.344503	prob:-0.924377	Valid:	rec:0.001788	prob:-6.180063
+[Epoch 14] Avg Training Time per Iter: 47.11 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 295.09 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.344206	prob:-1.163831	Valid:	rec:0.001690	prob:-6.342829
+[Epoch 15] Avg Training Time per Iter: 64.72 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 299.40 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.341361	prob:-1.246492	Valid:	rec:0.001683	prob:-6.403044
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 14357122421.264648
+Threshold Adjusted: 95967254638.67188
+Test	Before PA	precision:	0.6914	recall:	0.8000	f1:	0.7417	
+Test	After PA	precision:	0.9589	recall:	1.0000	f1:	0.9790	
+📈 AUC          = 0.8984
+📈 AUC (adjust) = 0.9998
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.7417
+📊 F1 (adjust)  = 0.9790
+📈 AUC          = 0.8984
+📈 AUC (adjust) = 0.9998
+Length of preds: 7945
+Length of labels: 7945
+Trainable params num: 94130
+entity 44
+[Epoch 1] Avg Training Time per Iter: 61.03 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 293.71 MB (0.29 GB)
+Epoch 01/15	Train:	rec:0.846848	prob:17.166947	Valid:	rec:0.106355	prob:-0.352418
+[Epoch 2] Avg Training Time per Iter: 64.94 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 295.09 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.464327	prob:8.985232	Valid:	rec:0.066271	prob:-1.414650
+[Epoch 3] Avg Training Time per Iter: 62.89 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 287.53 MB (0.28 GB)
+Epoch 03/15	Train:	rec:0.412237	prob:5.998737	Valid:	rec:0.079060	prob:-2.733873
+[Epoch 4] Avg Training Time per Iter: 63.57 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 293.40 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.375082	prob:3.666783	Valid:	rec:0.078211	prob:-3.957771
+[Epoch 5] Avg Training Time per Iter: 63.49 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.363301	prob:1.974517	Valid:	rec:0.069055	prob:-4.700194
+[Epoch 6] Avg Training Time per Iter: 64.11 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 293.40 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.361584	prob:0.780990	Valid:	rec:0.072261	prob:-5.255807
+[Epoch 7] Avg Training Time per Iter: 63.92 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 298.37 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.360608	prob:0.164618	Valid:	rec:0.069817	prob:-5.515297
+[Epoch 8] Avg Training Time per Iter: 64.20 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 294.68 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.361466	prob:-0.363532	Valid:	rec:0.069333	prob:-5.809803
+[Epoch 9] Avg Training Time per Iter: 64.74 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 293.40 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.361994	prob:-0.835288	Valid:	rec:0.073600	prob:-6.191131
+[Epoch 10] Avg Training Time per Iter: 64.20 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 290.27 MB (0.28 GB)
+Epoch 10/15	Train:	rec:0.362222	prob:-1.283529	Valid:	rec:0.070246	prob:-6.409673
+[Epoch 11] Avg Training Time per Iter: 64.65 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 292.21 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.362912	prob:-1.577081	Valid:	rec:0.071245	prob:-6.570728
+[Epoch 12] Avg Training Time per Iter: 62.82 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 296.84 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.363636	prob:-1.834201	Valid:	rec:0.070788	prob:-6.673477
+[Epoch 13] Avg Training Time per Iter: 64.04 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 301.10 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.362530	prob:-1.967157	Valid:	rec:0.070134	prob:-6.794659
+[Epoch 14] Avg Training Time per Iter: 62.89 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.364811	prob:-2.186028	Valid:	rec:0.072423	prob:-6.806837
+[Epoch 15] Avg Training Time per Iter: 64.96 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 288.88 MB (0.28 GB)
+Epoch 15/15	Train:	rec:0.363601	prob:-2.288007	Valid:	rec:0.072643	prob:-7.050348
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 515.850534794684
+Threshold Adjusted: 188646.0223892267
+Test	Before PA	precision:	0.1579	recall:	0.9600	f1:	0.2712	
+Test	After PA	precision:	0.3802	recall:	1.0000	f1:	0.5510	
+📈 AUC          = 0.9497
+📈 AUC (adjust) = 0.9903
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.2712
+📊 F1 (adjust)  = 0.5510
+📈 AUC          = 0.9497
+📈 AUC (adjust) = 0.9903
+Length of preds: 8541
+Length of labels: 8541
+Trainable params num: 94130
+entity 45
+[Epoch 1] Avg Training Time per Iter: 60.89 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 301.54 MB (0.29 GB)
+Epoch 01/15	Train:	rec:0.344115	prob:14.995119	Valid:	rec:0.066129	prob:-0.828826
+[Epoch 2] Avg Training Time per Iter: 63.92 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.076069	prob:7.349674	Valid:	rec:0.053321	prob:-2.292121
+[Epoch 3] Avg Training Time per Iter: 64.40 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 299.59 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.050286	prob:4.259850	Valid:	rec:0.050354	prob:-3.893423
+[Epoch 4] Avg Training Time per Iter: 64.17 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 296.34 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.041213	prob:1.912877	Valid:	rec:0.049152	prob:-4.874075
+[Epoch 5] Avg Training Time per Iter: 63.63 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 293.43 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.038662	prob:0.334764	Valid:	rec:0.048420	prob:-5.414194
+[Epoch 6] Avg Training Time per Iter: 61.95 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.037742	prob:-0.757575	Valid:	rec:0.047984	prob:-5.879628
+[Epoch 7] Avg Training Time per Iter: 62.95 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 292.16 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.037786	prob:-1.372463	Valid:	rec:0.047710	prob:-6.252033
+[Epoch 8] Avg Training Time per Iter: 62.49 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 292.23 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.037654	prob:-1.803848	Valid:	rec:0.047814	prob:-6.208855
+[Epoch 9] Avg Training Time per Iter: 64.10 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.037823	prob:-2.134808	Valid:	rec:0.047892	prob:-6.434864
+[Epoch 10] Avg Training Time per Iter: 60.43 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 292.68 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.038052	prob:-2.509627	Valid:	rec:0.047776	prob:-6.741141
+[Epoch 11] Avg Training Time per Iter: 49.37 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 293.40 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.037685	prob:-2.835578	Valid:	rec:0.047814	prob:-7.012953
+[Epoch 12] Avg Training Time per Iter: 49.78 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.037759	prob:-3.004931	Valid:	rec:0.047937	prob:-6.964379
+[Epoch 13] Avg Training Time per Iter: 48.06 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 293.40 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.038211	prob:-3.185019	Valid:	rec:0.047963	prob:-6.970443
+[Epoch 14] Avg Training Time per Iter: 47.18 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 276.25 MB (0.27 GB)
+Epoch 14/15	Train:	rec:0.038409	prob:-3.339925	Valid:	rec:0.047993	prob:-7.122224
+[Epoch 15] Avg Training Time per Iter: 48.66 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 277.93 MB (0.27 GB)
+Epoch 15/15	Train:	rec:0.038422	prob:-3.493932	Valid:	rec:0.047973	prob:-7.196207
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 3338120222.091675
+Threshold Adjusted: 24133501052.856445
+Test	Before PA	precision:	0.4736	recall:	0.9811	f1:	0.6388	
+Test	After PA	precision:	0.7026	recall:	0.8113	f1:	0.7531	
+📈 AUC          = 0.9717
+📈 AUC (adjust) = 0.8997
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.6388
+📊 F1 (adjust)  = 0.7531
+📈 AUC          = 0.9717
+📈 AUC (adjust) = 0.8997
+Length of preds: 7930
+Length of labels: 7930
+Trainable params num: 94130
+entity 46
+[Epoch 1] Avg Training Time per Iter: 50.39 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 290.94 MB (0.28 GB)
+Epoch 01/15	Train:	rec:0.670839	prob:14.438203	Valid:	rec:0.032349	prob:-0.850946
+[Epoch 2] Avg Training Time per Iter: 49.06 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.337539	prob:7.205670	Valid:	rec:0.010977	prob:-2.265367
+[Epoch 3] Avg Training Time per Iter: 48.51 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 292.22 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.258373	prob:4.169960	Valid:	rec:0.008839	prob:-3.884993
+[Epoch 4] Avg Training Time per Iter: 47.74 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 297.26 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.231061	prob:1.871852	Valid:	rec:0.004997	prob:-4.836505
+[Epoch 5] Avg Training Time per Iter: 58.81 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 287.55 MB (0.28 GB)
+Epoch 05/15	Train:	rec:0.224140	prob:0.344833	Valid:	rec:0.004484	prob:-5.514271
+[Epoch 6] Avg Training Time per Iter: 63.85 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 294.72 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.223866	prob:-0.622132	Valid:	rec:0.005893	prob:-5.881134
+[Epoch 7] Avg Training Time per Iter: 63.28 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 293.03 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.223974	prob:-1.231952	Valid:	rec:0.003954	prob:-6.264900
+[Epoch 8] Avg Training Time per Iter: 62.96 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 290.78 MB (0.28 GB)
+Epoch 08/15	Train:	rec:0.227531	prob:-1.769404	Valid:	rec:0.004481	prob:-6.234939
+[Epoch 9] Avg Training Time per Iter: 62.98 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 281.67 MB (0.28 GB)
+Epoch 09/15	Train:	rec:0.226396	prob:-2.148229	Valid:	rec:0.003287	prob:-6.525464
+[Epoch 10] Avg Training Time per Iter: 63.38 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 288.90 MB (0.28 GB)
+Epoch 10/15	Train:	rec:0.224994	prob:-2.591800	Valid:	rec:0.003884	prob:-6.555432
+[Epoch 11] Avg Training Time per Iter: 61.32 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 292.91 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.224258	prob:-2.957391	Valid:	rec:0.003379	prob:-6.934112
+[Epoch 12] Avg Training Time per Iter: 62.48 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.223457	prob:-3.135635	Valid:	rec:0.003667	prob:-6.885685
+[Epoch 13] Avg Training Time per Iter: 63.10 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.225108	prob:-3.303367	Valid:	rec:0.003828	prob:-7.093537
+[Epoch 14] Avg Training Time per Iter: 62.46 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 295.21 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.224189	prob:-3.479638	Valid:	rec:0.003465	prob:-7.094883
+[Epoch 15] Avg Training Time per Iter: 58.26 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 301.51 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.226163	prob:-3.633632	Valid:	rec:0.003354	prob:-7.202019
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 2.3817716290377335
+Threshold Adjusted: 15.976652393634911
+Test	Before PA	precision:	0.5835	recall:	0.7879	f1:	0.6704	
+Test	After PA	precision:	0.9763	recall:	1.0000	f1:	0.9880	
+📈 AUC          = 0.8205
+📈 AUC (adjust) = 0.9968
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.6704
+📊 F1 (adjust)  = 0.9880
+📈 AUC          = 0.8205
+📈 AUC (adjust) = 0.9968
+Length of preds: 7972
+Length of labels: 7972
+Trainable params num: 94130
+entity 47
+[Epoch 1] Avg Training Time per Iter: 49.76 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 01/15	Train:	rec:0.661660	prob:16.978755	Valid:	rec:0.013278	prob:-1.053861
+[Epoch 2] Avg Training Time per Iter: 48.31 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 293.35 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.288771	prob:8.619390	Valid:	rec:0.002386	prob:-2.337525
+[Epoch 3] Avg Training Time per Iter: 46.61 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 292.22 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.221285	prob:5.343903	Valid:	rec:0.001878	prob:-3.631412
+[Epoch 4] Avg Training Time per Iter: 48.71 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 298.35 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.190506	prob:2.908367	Valid:	rec:0.001684	prob:-4.560975
+[Epoch 5] Avg Training Time per Iter: 46.83 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.182378	prob:1.371485	Valid:	rec:0.001327	prob:-5.155395
+[Epoch 6] Avg Training Time per Iter: 48.33 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 293.33 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.181046	prob:0.282441	Valid:	rec:0.000955	prob:-5.637362
+[Epoch 7] Avg Training Time per Iter: 54.41 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.184174	prob:-0.225372	Valid:	rec:0.000971	prob:-5.697055
+[Epoch 8] Avg Training Time per Iter: 63.05 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 292.15 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.185576	prob:-0.724894	Valid:	rec:0.000884	prob:-5.977395
+[Epoch 9] Avg Training Time per Iter: 62.29 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 280.01 MB (0.27 GB)
+Epoch 09/15	Train:	rec:0.190232	prob:-1.109930	Valid:	rec:0.000685	prob:-6.028530
+[Epoch 10] Avg Training Time per Iter: 61.80 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 293.18 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.193233	prob:-1.479170	Valid:	rec:0.000561	prob:-6.387516
+[Epoch 11] Avg Training Time per Iter: 63.71 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 294.60 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.196784	prob:-1.841743	Valid:	rec:0.000472	prob:-6.495535
+[Epoch 12] Avg Training Time per Iter: 63.39 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 292.76 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.199759	prob:-1.967093	Valid:	rec:0.000439	prob:-6.594206
+[Epoch 13] Avg Training Time per Iter: 62.75 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 274.79 MB (0.27 GB)
+Epoch 13/15	Train:	rec:0.202858	prob:-2.213139	Valid:	rec:0.000401	prob:-6.628818
+[Epoch 14] Avg Training Time per Iter: 63.55 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.202884	prob:-2.283564	Valid:	rec:0.000354	prob:-6.827354
+[Epoch 15] Avg Training Time per Iter: 63.95 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 298.78 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.205589	prob:-2.445017	Valid:	rec:0.000331	prob:-6.881604
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 1829623222.3510742
+Threshold Adjusted: 6745947753906.25
+Test	Before PA	precision:	0.2821	recall:	0.9875	f1:	0.4389	
+Test	After PA	precision:	1.0000	recall:	1.0000	f1:	1.0000	
+📈 AUC          = 0.9795
+📈 AUC (adjust) = 1.0000
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.4389
+📊 F1 (adjust)  = 1.0000
+📈 AUC          = 0.9795
+📈 AUC (adjust) = 1.0000
+Length of preds: 7145
+Length of labels: 7145
+Trainable params num: 94130
+entity 48
+[Epoch 1] Avg Training Time per Iter: 55.02 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 277.92 MB (0.27 GB)
+Epoch 01/15	Train:	rec:1.912260	prob:21.717037	Valid:	rec:0.608501	prob:0.742334
+[Epoch 2] Avg Training Time per Iter: 56.00 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 293.40 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.883824	prob:16.389806	Valid:	rec:0.309913	prob:0.227728
+[Epoch 3] Avg Training Time per Iter: 54.22 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 242.18 MB (0.24 GB)
+Epoch 03/15	Train:	rec:0.638298	prob:13.105067	Valid:	rec:0.145634	prob:-0.022655
+[Epoch 4] Avg Training Time per Iter: 59.04 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 268.58 MB (0.26 GB)
+Epoch 04/15	Train:	rec:0.508253	prob:11.974612	Valid:	rec:0.088962	prob:-0.217496
+[Epoch 5] Avg Training Time per Iter: 56.24 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 267.17 MB (0.26 GB)
+Epoch 05/15	Train:	rec:0.436033	prob:9.609745	Valid:	rec:0.069862	prob:-0.381750
+[Epoch 6] Avg Training Time per Iter: 55.79 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 273.92 MB (0.27 GB)
+Epoch 06/15	Train:	rec:0.397887	prob:9.013098	Valid:	rec:0.054724	prob:-0.480947
+[Epoch 7] Avg Training Time per Iter: 58.40 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 282.84 MB (0.28 GB)
+Epoch 07/15	Train:	rec:0.376096	prob:8.618439	Valid:	rec:0.047524	prob:-0.600767
+[Epoch 8] Avg Training Time per Iter: 50.69 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 251.67 MB (0.25 GB)
+Epoch 08/15	Train:	rec:0.367304	prob:8.121056	Valid:	rec:0.037660	prob:-0.774939
+[Epoch 9] Avg Training Time per Iter: 55.69 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 291.76 MB (0.28 GB)
+Epoch 09/15	Train:	rec:0.346624	prob:7.657182	Valid:	rec:0.034264	prob:-0.816996
+[Epoch 10] Avg Training Time per Iter: 58.22 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 299.56 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.337694	prob:7.426490	Valid:	rec:0.038275	prob:-0.806851
+[Epoch 11] Avg Training Time per Iter: 58.59 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 295.09 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.329636	prob:7.200570	Valid:	rec:0.036455	prob:-0.882089
+[Epoch 12] Avg Training Time per Iter: 58.37 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 276.83 MB (0.27 GB)
+Epoch 12/15	Train:	rec:0.319377	prob:7.018350	Valid:	rec:0.034743	prob:-0.977446
+[Epoch 13] Avg Training Time per Iter: 56.49 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 218.00 MB (0.21 GB)
+Epoch 13/15	Train:	rec:0.321919	prob:6.438734	Valid:	rec:0.035110	prob:-1.061955
+[Epoch 14] Avg Training Time per Iter: 58.51 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 252.13 MB (0.25 GB)
+Epoch 14/15	Train:	rec:0.308723	prob:6.442802	Valid:	rec:0.035724	prob:-1.113793
+[Epoch 15] Avg Training Time per Iter: 55.50 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 264.29 MB (0.26 GB)
+Epoch 15/15	Train:	rec:0.302359	prob:6.325897	Valid:	rec:0.032134	prob:-1.202800
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 1.0286994924106165
+Threshold Adjusted: 2.1217701807999023
+Test	Before PA	precision:	0.0208	recall:	0.9800	f1:	0.0408	
+Test	After PA	precision:	0.1534	recall:	1.0000	f1:	0.2660	
+📈 AUC          = 0.7367
+📈 AUC (adjust) = 0.9696
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.0408
+📊 F1 (adjust)  = 0.2660
+📈 AUC          = 0.7367
+📈 AUC (adjust) = 0.9696
+Length of preds: 4594
+Length of labels: 4594
+Trainable params num: 94130
+entity 49
+[Epoch 1] Avg Training Time per Iter: 56.94 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 288.90 MB (0.28 GB)
+Epoch 01/15	Train:	rec:1.426746	prob:24.560932	Valid:	rec:0.370685	prob:0.370092
+[Epoch 2] Avg Training Time per Iter: 55.35 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 287.54 MB (0.28 GB)
+Epoch 02/15	Train:	rec:0.747425	prob:16.873899	Valid:	rec:0.451215	prob:0.483229
+[Epoch 3] Avg Training Time per Iter: 58.23 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 287.56 MB (0.28 GB)
+Epoch 03/15	Train:	rec:0.595199	prob:13.257169	Valid:	rec:0.253344	prob:0.073697
+[Epoch 4] Avg Training Time per Iter: 57.80 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 292.22 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.456277	prob:11.229853	Valid:	rec:0.133475	prob:-0.231025
+[Epoch 5] Avg Training Time per Iter: 59.07 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 297.68 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.378839	prob:9.858816	Valid:	rec:0.096314	prob:-0.477834
+[Epoch 6] Avg Training Time per Iter: 58.00 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 281.81 MB (0.28 GB)
+Epoch 06/15	Train:	rec:0.346344	prob:9.135067	Valid:	rec:0.080863	prob:-0.604989
+[Epoch 7] Avg Training Time per Iter: 52.81 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 207.17 MB (0.20 GB)
+Epoch 07/15	Train:	rec:0.324696	prob:8.247405	Valid:	rec:0.075244	prob:-0.706175
+[Epoch 8] Avg Training Time per Iter: 58.51 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 291.32 MB (0.28 GB)
+Epoch 08/15	Train:	rec:0.313430	prob:8.162573	Valid:	rec:0.065806	prob:-0.828017
+[Epoch 9] Avg Training Time per Iter: 55.58 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 216.74 MB (0.21 GB)
+Epoch 09/15	Train:	rec:0.294546	prob:7.278180	Valid:	rec:0.059329	prob:-0.907474
+[Epoch 10] Avg Training Time per Iter: 56.36 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 279.99 MB (0.27 GB)
+Epoch 10/15	Train:	rec:0.280826	prob:7.118912	Valid:	rec:0.061262	prob:-1.034568
+[Epoch 11] Avg Training Time per Iter: 55.88 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 295.11 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.272088	prob:6.854768	Valid:	rec:0.056853	prob:-1.115677
+[Epoch 12] Avg Training Time per Iter: 56.78 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 290.27 MB (0.28 GB)
+Epoch 12/15	Train:	rec:0.266376	prob:6.580972	Valid:	rec:0.050527	prob:-1.193063
+[Epoch 13] Avg Training Time per Iter: 54.28 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 243.75 MB (0.24 GB)
+Epoch 13/15	Train:	rec:0.273040	prob:6.468825	Valid:	rec:0.047659	prob:-1.274023
+[Epoch 14] Avg Training Time per Iter: 56.27 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 250.33 MB (0.24 GB)
+Epoch 14/15	Train:	rec:0.259692	prob:6.060884	Valid:	rec:0.047867	prob:-1.341038
+[Epoch 15] Avg Training Time per Iter: 58.37 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 265.37 MB (0.26 GB)
+Epoch 15/15	Train:	rec:0.255671	prob:6.160097	Valid:	rec:0.046382	prob:-1.415321
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 8.742238751951021
+Threshold Adjusted: 13.273098598597493
+Test	Before PA	precision:	0.0898	recall:	0.3750	f1:	0.1449	
+Test	After PA	precision:	0.5000	recall:	1.0000	f1:	0.6667	
+📈 AUC          = 0.6699
+📈 AUC (adjust) = 0.9954
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.1449
+📊 F1 (adjust)  = 0.6667
+📈 AUC          = 0.6699
+📈 AUC (adjust) = 0.9954
+Length of preds: 4354
+Length of labels: 4354
+Trainable params num: 94130
+entity 50
+[Epoch 1] Avg Training Time per Iter: 61.99 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 300.87 MB (0.29 GB)
+Epoch 01/15	Train:	rec:0.828935	prob:16.005114	Valid:	rec:0.039815	prob:-0.779730
+[Epoch 2] Avg Training Time per Iter: 63.44 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 299.05 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.492869	prob:8.168627	Valid:	rec:0.009614	prob:-2.237143
+[Epoch 3] Avg Training Time per Iter: 60.98 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.446729	prob:5.106133	Valid:	rec:0.005546	prob:-3.721249
+[Epoch 4] Avg Training Time per Iter: 64.76 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 301.07 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.441434	prob:2.832459	Valid:	rec:0.004306	prob:-4.865562
+[Epoch 5] Avg Training Time per Iter: 61.27 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 295.09 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.448724	prob:1.181677	Valid:	rec:0.003840	prob:-5.586526
+[Epoch 6] Avg Training Time per Iter: 63.32 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 280.94 MB (0.27 GB)
+Epoch 06/15	Train:	rec:0.458356	prob:-0.112390	Valid:	rec:0.003644	prob:-5.998497
+[Epoch 7] Avg Training Time per Iter: 62.93 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 292.15 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.462922	prob:-0.537553	Valid:	rec:0.003622	prob:-6.391400
+[Epoch 8] Avg Training Time per Iter: 63.96 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 292.39 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.466630	prob:-1.139506	Valid:	rec:0.003434	prob:-6.345620
+[Epoch 9] Avg Training Time per Iter: 62.41 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.468782	prob:-1.660540	Valid:	rec:0.003672	prob:-6.330298
+[Epoch 10] Avg Training Time per Iter: 62.39 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 299.59 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.467418	prob:-1.974906	Valid:	rec:0.003482	prob:-6.685084
+[Epoch 11] Avg Training Time per Iter: 62.74 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 293.93 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.467602	prob:-2.417174	Valid:	rec:0.003291	prob:-7.015644
+[Epoch 12] Avg Training Time per Iter: 62.14 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 296.34 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.468319	prob:-2.595104	Valid:	rec:0.003231	prob:-6.970613
+[Epoch 13] Avg Training Time per Iter: 63.08 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 297.66 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.468043	prob:-2.922189	Valid:	rec:0.003172	prob:-7.172020
+[Epoch 14] Avg Training Time per Iter: 62.13 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 293.40 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.469138	prob:-3.073751	Valid:	rec:0.003236	prob:-7.011877
+[Epoch 15] Avg Training Time per Iter: 64.40 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 299.59 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.469201	prob:-3.237080	Valid:	rec:0.003191	prob:-7.145337
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 2.325289125952584
+Threshold Adjusted: 14.089520976222776
+Test	Before PA	precision:	0.7961	recall:	0.6654	f1:	0.7249	
+Test	After PA	precision:	0.9992	recall:	1.0000	f1:	0.9996	
+📈 AUC          = 0.7997
+📈 AUC (adjust) = 0.9998
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.7249
+📊 F1 (adjust)  = 0.9996
+📈 AUC          = 0.7997
+📈 AUC (adjust) = 0.9998
+Length of preds: 8532
+Length of labels: 8532
+Trainable params num: 94130
+entity 51
+[Epoch 1] Avg Training Time per Iter: 57.67 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 288.24 MB (0.28 GB)
+Epoch 01/15	Train:	rec:0.521873	prob:17.454978	Valid:	rec:0.041064	prob:-0.508707
+[Epoch 2] Avg Training Time per Iter: 61.33 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 287.56 MB (0.28 GB)
+Epoch 02/15	Train:	rec:0.086639	prob:10.629040	Valid:	rec:0.019372	prob:-1.028900
+[Epoch 3] Avg Training Time per Iter: 63.83 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 298.35 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.040947	prob:8.048024	Valid:	rec:0.009499	prob:-1.826037
+[Epoch 4] Avg Training Time per Iter: 60.08 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.023940	prob:6.158939	Valid:	rec:0.003818	prob:-2.583101
+[Epoch 5] Avg Training Time per Iter: 61.03 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 281.84 MB (0.28 GB)
+Epoch 05/15	Train:	rec:0.012167	prob:4.497232	Valid:	rec:0.002160	prob:-3.393998
+[Epoch 6] Avg Training Time per Iter: 61.48 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 288.92 MB (0.28 GB)
+Epoch 06/15	Train:	rec:0.007647	prob:3.405055	Valid:	rec:0.001686	prob:-3.824335
+[Epoch 7] Avg Training Time per Iter: 61.40 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 297.79 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.005483	prob:2.648140	Valid:	rec:0.001299	prob:-4.225393
+[Epoch 8] Avg Training Time per Iter: 61.49 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 278.12 MB (0.27 GB)
+Epoch 08/15	Train:	rec:0.003978	prob:2.037254	Valid:	rec:0.001327	prob:-4.543351
+[Epoch 9] Avg Training Time per Iter: 61.21 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.003003	prob:1.326438	Valid:	rec:0.001100	prob:-4.849236
+[Epoch 10] Avg Training Time per Iter: 64.08 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 294.09 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.002295	prob:0.819398	Valid:	rec:0.001220	prob:-5.014685
+[Epoch 11] Avg Training Time per Iter: 64.33 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 298.35 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.001808	prob:0.383915	Valid:	rec:0.000700	prob:-5.377438
+[Epoch 12] Avg Training Time per Iter: 64.72 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 294.83 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.001574	prob:0.094664	Valid:	rec:0.000833	prob:-5.462459
+[Epoch 13] Avg Training Time per Iter: 63.42 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 295.11 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.001362	prob:-0.247951	Valid:	rec:0.000891	prob:-5.574563
+[Epoch 14] Avg Training Time per Iter: 60.94 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 259.28 MB (0.25 GB)
+Epoch 14/15	Train:	rec:0.001200	prob:-0.389219	Valid:	rec:0.000760	prob:-5.645109
+[Epoch 15] Avg Training Time per Iter: 61.22 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 293.17 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.001067	prob:-0.680778	Valid:	rec:0.000633	prob:-5.857290
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 3550308704.3762207
+Threshold Adjusted: 54061233520.50781
+Test	Before PA	precision:	0.1220	recall:	1.0000	f1:	0.2175	
+Test	After PA	precision:	0.1290	recall:	1.0000	f1:	0.2286	
+📈 AUC          = 0.9223
+📈 AUC (adjust) = 0.9271
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.2175
+📊 F1 (adjust)  = 0.2286
+📈 AUC          = 0.9223
+📈 AUC (adjust) = 0.9271
+Length of preds: 7564
+Length of labels: 7564
+Trainable params num: 94130
+entity 52
+[Epoch 1] Avg Training Time per Iter: 58.32 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 296.36 MB (0.29 GB)
+Epoch 01/15	Train:	rec:1.140480	prob:14.869733	Valid:	rec:0.471050	prob:-0.504775
+[Epoch 2] Avg Training Time per Iter: 63.04 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 288.92 MB (0.28 GB)
+Epoch 02/15	Train:	rec:0.616484	prob:7.855016	Valid:	rec:0.363428	prob:-1.461653
+[Epoch 3] Avg Training Time per Iter: 63.25 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 292.23 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.527940	prob:5.179434	Valid:	rec:0.310223	prob:-2.399839
+[Epoch 4] Avg Training Time per Iter: 62.49 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 279.96 MB (0.27 GB)
+Epoch 04/15	Train:	rec:0.532144	prob:3.190391	Valid:	rec:0.286625	prob:-2.938032
+[Epoch 5] Avg Training Time per Iter: 64.08 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 302.24 MB (0.30 GB)
+Epoch 05/15	Train:	rec:0.450627	prob:2.038691	Valid:	rec:0.282147	prob:-1.844438
+[Epoch 6] Avg Training Time per Iter: 61.08 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 291.22 MB (0.28 GB)
+Epoch 06/15	Train:	rec:0.413141	prob:1.481420	Valid:	rec:0.272036	prob:-4.089363
+[Epoch 7] Avg Training Time per Iter: 63.21 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 300.76 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.404948	prob:0.700365	Valid:	rec:0.269396	prob:-4.231749
+[Epoch 8] Avg Training Time per Iter: 61.96 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 298.34 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.400394	prob:0.242267	Valid:	rec:0.265760	prob:-4.257617
+[Epoch 9] Avg Training Time per Iter: 62.33 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 298.75 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.394746	prob:0.143557	Valid:	rec:0.263494	prob:-4.697185
+[Epoch 10] Avg Training Time per Iter: 62.02 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 288.91 MB (0.28 GB)
+Epoch 10/15	Train:	rec:0.414547	prob:-0.455373	Valid:	rec:0.260874	prob:-4.546135
+[Epoch 11] Avg Training Time per Iter: 63.33 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 292.44 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.388099	prob:-0.804697	Valid:	rec:0.259956	prob:-5.135089
+[Epoch 12] Avg Training Time per Iter: 64.21 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 298.35 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.389499	prob:-0.929657	Valid:	rec:0.258437	prob:-5.048838
+[Epoch 13] Avg Training Time per Iter: 60.64 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 295.12 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.385384	prob:-1.195754	Valid:	rec:0.257541	prob:-5.120053
+[Epoch 14] Avg Training Time per Iter: 63.83 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 299.59 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.467085	prob:-1.244504	Valid:	rec:0.257158	prob:-5.233472
+[Epoch 15] Avg Training Time per Iter: 63.48 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 297.59 MB (0.29 GB)
+Epoch 15/15	Train:	rec:0.381522	prob:-1.382594	Valid:	rec:0.255759	prob:-5.438803
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 35.488149388560515
+Threshold Adjusted: 187895.81920489046
+Test	Before PA	precision:	0.9812	recall:	0.4205	f1:	0.5887	
+Test	After PA	precision:	1.0000	recall:	1.0000	f1:	1.0000	
+📈 AUC          = 0.7096
+📈 AUC (adjust) = 1.0000
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.5887
+📊 F1 (adjust)  = 1.0000
+📈 AUC          = 0.7096
+📈 AUC (adjust) = 1.0000
+Length of preds: 8110
+Length of labels: 8110
+Trainable params num: 94130
+entity 53
+[Epoch 1] Avg Training Time per Iter: 59.65 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 281.84 MB (0.28 GB)
+Epoch 01/15	Train:	rec:2.067696	prob:24.828551	Valid:	rec:0.388794	prob:0.266865
+[Epoch 2] Avg Training Time per Iter: 53.26 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 293.75 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.966394	prob:15.770484	Valid:	rec:0.195859	prob:-0.130006
+[Epoch 3] Avg Training Time per Iter: 57.59 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 292.27 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.753146	prob:13.156415	Valid:	rec:0.095323	prob:-0.474052
+[Epoch 4] Avg Training Time per Iter: 53.39 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 281.80 MB (0.28 GB)
+Epoch 04/15	Train:	rec:0.658466	prob:10.815047	Valid:	rec:0.043828	prob:-0.787471
+[Epoch 5] Avg Training Time per Iter: 54.70 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 242.45 MB (0.24 GB)
+Epoch 05/15	Train:	rec:0.598104	prob:9.466817	Valid:	rec:0.048441	prob:-1.022471
+[Epoch 6] Avg Training Time per Iter: 52.54 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 250.35 MB (0.24 GB)
+Epoch 06/15	Train:	rec:0.536910	prob:8.460084	Valid:	rec:0.040681	prob:-1.166397
+[Epoch 7] Avg Training Time per Iter: 56.08 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 265.36 MB (0.26 GB)
+Epoch 07/15	Train:	rec:0.552204	prob:8.110775	Valid:	rec:0.036729	prob:-1.364121
+[Epoch 8] Avg Training Time per Iter: 58.35 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 292.66 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.522565	prob:7.570909	Valid:	rec:0.031421	prob:-1.597496
+[Epoch 9] Avg Training Time per Iter: 57.81 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 275.58 MB (0.27 GB)
+Epoch 09/15	Train:	rec:0.503141	prob:7.067545	Valid:	rec:0.027218	prob:-1.836000
+[Epoch 10] Avg Training Time per Iter: 54.30 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 265.23 MB (0.26 GB)
+Epoch 10/15	Train:	rec:0.488987	prob:6.756697	Valid:	rec:0.026213	prob:-1.969645
+[Epoch 11] Avg Training Time per Iter: 57.12 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 293.95 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.520886	prob:6.356835	Valid:	rec:0.027374	prob:-2.047760
+[Epoch 12] Avg Training Time per Iter: 52.51 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 259.13 MB (0.25 GB)
+Epoch 12/15	Train:	rec:0.511003	prob:6.202566	Valid:	rec:0.024650	prob:-2.121357
+[Epoch 13] Avg Training Time per Iter: 58.13 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 288.89 MB (0.28 GB)
+Epoch 13/15	Train:	rec:0.491668	prob:5.917103	Valid:	rec:0.019801	prob:-2.228981
+[Epoch 14] Avg Training Time per Iter: 56.59 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 287.53 MB (0.28 GB)
+Epoch 14/15	Train:	rec:0.494973	prob:5.738092	Valid:	rec:0.017367	prob:-2.362392
+[Epoch 15] Avg Training Time per Iter: 55.96 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 221.69 MB (0.22 GB)
+Epoch 15/15	Train:	rec:0.467809	prob:5.496002	Valid:	rec:0.019386	prob:-2.467260
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 0.21812334677442233
+Threshold Adjusted: 12.753687307061755
+Test	Before PA	precision:	0.4584	recall:	0.9947	f1:	0.6276	
+Test	After PA	precision:	0.9848	recall:	1.0000	f1:	0.9923	
+📈 AUC          = 0.5088
+📈 AUC (adjust) = 0.9936
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.6276
+📊 F1 (adjust)  = 0.9923
+📈 AUC          = 0.5088
+📈 AUC (adjust) = 0.9936
+Length of preds: 8276
+Length of labels: 8276
+Trainable params num: 94130
+entity 54
+[Epoch 1] Avg Training Time per Iter: 53.00 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 281.82 MB (0.28 GB)
+Epoch 01/15	Train:	rec:1.755360	prob:21.538343	Valid:	rec:0.138944	prob:0.151145
+[Epoch 2] Avg Training Time per Iter: 57.65 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 287.56 MB (0.28 GB)
+Epoch 02/15	Train:	rec:0.824417	prob:16.190097	Valid:	rec:0.117763	prob:0.043892
+[Epoch 3] Avg Training Time per Iter: 54.22 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.662523	prob:12.443341	Valid:	rec:0.064485	prob:-0.221534
+[Epoch 4] Avg Training Time per Iter: 47.74 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 292.22 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.605741	prob:10.959062	Valid:	rec:0.046271	prob:-0.541335
+[Epoch 5] Avg Training Time per Iter: 45.98 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 253.16 MB (0.25 GB)
+Epoch 05/15	Train:	rec:0.553901	prob:9.290025	Valid:	rec:0.020623	prob:-0.839831
+[Epoch 6] Avg Training Time per Iter: 48.98 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 234.49 MB (0.23 GB)
+Epoch 06/15	Train:	rec:0.540942	prob:8.442948	Valid:	rec:0.018928	prob:-1.006813
+[Epoch 7] Avg Training Time per Iter: 48.48 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 287.56 MB (0.28 GB)
+Epoch 07/15	Train:	rec:0.515341	prob:8.048906	Valid:	rec:0.020059	prob:-1.183781
+[Epoch 8] Avg Training Time per Iter: 49.41 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 291.30 MB (0.28 GB)
+Epoch 08/15	Train:	rec:0.531188	prob:7.623271	Valid:	rec:0.014540	prob:-1.362014
+[Epoch 9] Avg Training Time per Iter: 48.69 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 290.26 MB (0.28 GB)
+Epoch 09/15	Train:	rec:0.510315	prob:7.205384	Valid:	rec:0.011816	prob:-1.538743
+[Epoch 10] Avg Training Time per Iter: 48.48 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 274.82 MB (0.27 GB)
+Epoch 10/15	Train:	rec:0.511917	prob:6.664715	Valid:	rec:0.009723	prob:-1.705312
+[Epoch 11] Avg Training Time per Iter: 46.45 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 293.33 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.509275	prob:6.414861	Valid:	rec:0.009261	prob:-1.799698
+[Epoch 12] Avg Training Time per Iter: 49.37 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 280.00 MB (0.27 GB)
+Epoch 12/15	Train:	rec:0.489807	prob:6.239724	Valid:	rec:0.010295	prob:-1.904444
+[Epoch 13] Avg Training Time per Iter: 46.57 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 287.54 MB (0.28 GB)
+Epoch 13/15	Train:	rec:0.488264	prob:6.037943	Valid:	rec:0.008586	prob:-2.005976
+[Epoch 14] Avg Training Time per Iter: 50.51 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 276.31 MB (0.27 GB)
+Epoch 14/15	Train:	rec:0.507920	prob:5.906935	Valid:	rec:0.008369	prob:-2.120829
+[Epoch 15] Avg Training Time per Iter: 45.68 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 250.14 MB (0.24 GB)
+Epoch 15/15	Train:	rec:0.525669	prob:5.608644	Valid:	rec:0.006970	prob:-2.229985
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 0.31167803092353363
+Threshold Adjusted: 4.776746973671149
+Test	Before PA	precision:	0.4587	recall:	1.0000	f1:	0.6289	
+Test	After PA	precision:	0.9703	recall:	1.0000	f1:	0.9849	
+📈 AUC          = 0.5018
+📈 AUC (adjust) = 0.9871
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.6289
+📊 F1 (adjust)  = 0.9849
+📈 AUC          = 0.5018
+📈 AUC (adjust) = 0.9871
+Length of preds: 8335
+Length of labels: 8335
+Trainable params num: 94130
+entity 55
+[Epoch 1] Avg Training Time per Iter: 49.56 ms/iter
+[Epoch 1] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 01/15	Train:	rec:1.200890	prob:17.074608	Valid:	rec:0.544387	prob:-0.135969
+[Epoch 2] Avg Training Time per Iter: 48.24 ms/iter
+[Epoch 2] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 02/15	Train:	rec:0.690430	prob:9.573585	Valid:	rec:0.457189	prob:-0.834823
+[Epoch 3] Avg Training Time per Iter: 48.26 ms/iter
+[Epoch 3] GPU Memory Usage (peak): 298.77 MB (0.29 GB)
+Epoch 03/15	Train:	rec:0.565958	prob:7.005600	Valid:	rec:0.398455	prob:-1.658410
+[Epoch 4] Avg Training Time per Iter: 47.13 ms/iter
+[Epoch 4] GPU Memory Usage (peak): 295.09 MB (0.29 GB)
+Epoch 04/15	Train:	rec:0.481113	prob:5.115150	Valid:	rec:0.322936	prob:-2.728075
+[Epoch 5] Avg Training Time per Iter: 48.53 ms/iter
+[Epoch 5] GPU Memory Usage (peak): 295.04 MB (0.29 GB)
+Epoch 05/15	Train:	rec:0.435752	prob:3.460645	Valid:	rec:0.314621	prob:-3.567298
+[Epoch 6] Avg Training Time per Iter: 48.22 ms/iter
+[Epoch 6] GPU Memory Usage (peak): 293.35 MB (0.29 GB)
+Epoch 06/15	Train:	rec:0.420020	prob:2.312619	Valid:	rec:0.320936	prob:-4.043464
+[Epoch 7] Avg Training Time per Iter: 48.32 ms/iter
+[Epoch 7] GPU Memory Usage (peak): 300.15 MB (0.29 GB)
+Epoch 07/15	Train:	rec:0.413070	prob:1.719535	Valid:	rec:0.301101	prob:-4.356186
+[Epoch 8] Avg Training Time per Iter: 48.00 ms/iter
+[Epoch 8] GPU Memory Usage (peak): 298.32 MB (0.29 GB)
+Epoch 08/15	Train:	rec:0.408183	prob:1.136527	Valid:	rec:0.304575	prob:-4.700749
+[Epoch 9] Avg Training Time per Iter: 47.81 ms/iter
+[Epoch 9] GPU Memory Usage (peak): 294.40 MB (0.29 GB)
+Epoch 09/15	Train:	rec:0.406031	prob:0.640580	Valid:	rec:0.307908	prob:-4.990277
+[Epoch 10] Avg Training Time per Iter: 46.91 ms/iter
+[Epoch 10] GPU Memory Usage (peak): 299.56 MB (0.29 GB)
+Epoch 10/15	Train:	rec:0.400333	prob:0.163142	Valid:	rec:0.303162	prob:-5.112498
+[Epoch 11] Avg Training Time per Iter: 47.52 ms/iter
+[Epoch 11] GPU Memory Usage (peak): 292.69 MB (0.29 GB)
+Epoch 11/15	Train:	rec:0.398976	prob:-0.317655	Valid:	rec:0.299318	prob:-5.223952
+[Epoch 12] Avg Training Time per Iter: 47.42 ms/iter
+[Epoch 12] GPU Memory Usage (peak): 299.59 MB (0.29 GB)
+Epoch 12/15	Train:	rec:0.395915	prob:-0.431371	Valid:	rec:0.297502	prob:-5.378402
+[Epoch 13] Avg Training Time per Iter: 48.65 ms/iter
+[Epoch 13] GPU Memory Usage (peak): 293.34 MB (0.29 GB)
+Epoch 13/15	Train:	rec:0.396064	prob:-0.645510	Valid:	rec:0.298170	prob:-5.377326
+[Epoch 14] Avg Training Time per Iter: 47.78 ms/iter
+[Epoch 14] GPU Memory Usage (peak): 292.49 MB (0.29 GB)
+Epoch 14/15	Train:	rec:0.393498	prob:-0.817153	Valid:	rec:0.296205	prob:-5.647834
+[Epoch 15] Avg Training Time per Iter: 48.70 ms/iter
+[Epoch 15] GPU Memory Usage (peak): 282.32 MB (0.28 GB)
+Epoch 15/15	Train:	rec:0.391939	prob:-1.022137	Valid:	rec:0.296392	prob:-5.557693
+Training is over...
+✅ GT/Rec + Error dual-column subplot saved at: sensitive_hue/model_states/SMAP/reconstruction_vs_gt_pos50.png
+Threshold: 162.71828529656062
+Threshold Adjusted: 169396.38024252452
+Test	Before PA	precision:	0.3333	recall:	0.1500	f1:	0.2069	
+Test	After PA	precision:	1.0000	recall:	1.0000	f1:	1.0000	
+📈 AUC          = 0.5743
+📈 AUC (adjust) = 1.0000
+✅ False negative visualization saved to: sensitive_hue/model_states/SMAP/fn_visualize.png
+📊 F1           = 0.2069
+📊 F1 (adjust)  = 1.0000
+📈 AUC          = 0.5743
+📈 AUC (adjust) = 1.0000
+Length of preds: 8277
+Length of labels: 8277
+Average	Before PA	precision:	0.3530	recall:	0.8080	f1:	0.4913	
+Average	After PA	precision:	0.9374	recall:	0.9970	f1:	0.9663	
+📈 AUC          = 0.7946
+📈 AUC (adjust) = 0.9936
+[TRAIN END]   2025-09-18 20:28:39
+[TRAIN TIME]  total=0:34:01 (2041.32s)
